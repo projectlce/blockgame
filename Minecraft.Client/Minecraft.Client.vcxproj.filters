@@ -723,6 +723,9 @@
     <Filter Include="PSVita\Miles Sound System\lib">
       <UniqueIdentifier>{0061db22-43de-4b54-a161-c43958cdcd7e}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Windows64\Rendering">
+      <UniqueIdentifier>{9c9d6295-257a-4432-a6aa-5a2570c345b1}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include="ReadMe.txt" />
