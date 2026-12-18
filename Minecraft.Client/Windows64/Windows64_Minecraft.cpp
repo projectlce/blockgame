@@ -388,8 +388,10 @@ BOOL InitInstance(HINSTANCE hInstance, int nCmdShow)
 	RECT wr = {0, 0, g_iScreenWidth, g_iScreenHeight};    // set the size, but not the position
 	AdjustWindowRect(&wr, WS_OVERLAPPEDWINDOW, FALSE);    // adjust the size
 
-	g_hWnd = CreateWindow(	"MinecraftClass",
-		"Minecraft",
+	const std::wstring windowTitle = wstring(L"Project LCE - ") + VER_FILEVERSION_STR_W + wstring(L" - Minecraft: Console Edition");
+
+	g_hWnd = CreateWindowW(	L"MinecraftClass",
+		windowTitle.c_str(),
 		WS_OVERLAPPEDWINDOW,
 		CW_USEDEFAULT,
 		0,

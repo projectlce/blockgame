@@ -1,4 +1,4 @@
-﻿Build started 12/18/2026 6:03:24 PM.
+﻿Build started 12/18/2026 8:36:57 PM.
      1>Project "E:\Project LCE\Minecraft.Client\Minecraft.Client.vcxproj" on node 2 (Build target(s)).
      1>C:\Windows\Microsoft.NET\Framework\v4.0.30319\Microsoft.Common.Targets(1680,5): warning MSB3785: No SDKs were found. SDKReference items will not be resolved. If your application requires these references there may be compilation errors.
      1>ClCompile:
@@ -37,8 +37,8 @@
          ChickenModel.cpp
          ChickenRenderer.cpp
          Chunk.cpp
-         ClientConstants.cpp
      1>ChestRenderer.cpp(82): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+         ClientConstants.cpp
          ClockTexture.cpp
          Consoles_SoundEngine.cpp
          SoundEngine.cpp
@@ -46,18 +46,18 @@
          ColourTable.cpp
      1>ClockTexture.cpp(63): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>ClockTexture.cpp(76): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
-         ConsoleGameMode.cpp
-         Console_Utils.cpp
-         Consoles_App.cpp
-     1>Common\Audio\SoundEngine.cpp(649): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
-     1>Common\Audio\SoundEngine.cpp(650): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
-     1>Common\Audio\SoundEngine.cpp(651): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
      1>Chunk.cpp(111): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Chunk.cpp(112): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Chunk.cpp(113): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Chunk.cpp(114): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Chunk.cpp(115): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Chunk.cpp(116): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+         ConsoleGameMode.cpp
+     1>Common\Audio\SoundEngine.cpp(649): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
+     1>Common\Audio\SoundEngine.cpp(650): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
+     1>Common\Audio\SoundEngine.cpp(651): warning C4244: '=' : conversion from 'double' to 'F32', possible loss of data
+         Console_Utils.cpp
+         Consoles_App.cpp
          DLCAudioFile.cpp
          DLCCapeFile.cpp
      1>Common\DLC\DLCAudioFile.cpp(86): warning C4018: '<=' : signed/unsigned mismatch
@@ -79,13 +79,14 @@
          ApplySchematicRuleDefinition.cpp
      1>Common\GameRules\AddItemRuleDefinition.cpp(111): warning C4018: '<' : signed/unsigned mismatch
      1>Common\GameRules\AddItemRuleDefinition.cpp(116): warning C4018: '<' : signed/unsigned mismatch
-         BiomeOverride.cpp
      1>Common\GameRules\ApplySchematicRuleDefinition.cpp(97): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>Common\GameRules\ApplySchematicRuleDefinition.cpp(187): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
      1>Common\GameRules\ApplySchematicRuleDefinition.cpp(221): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
      1>Common\GameRules\ApplySchematicRuleDefinition.cpp(241): warning C4244: 'return' : conversion from 'double' to 'int', possible loss of data
+         BiomeOverride.cpp
          CollectItemRuleDefinition.cpp
          CompleteAllRuleDefinition.cpp
+         CompoundGameRuleDefinition.cpp
      1>Common\Consoles_App.cpp(3223): warning C4018: '<' : signed/unsigned mismatch
      1>Common\Consoles_App.cpp(3242): warning C4258: 'i' : definition from the for loop is ignored; the definition from the enclosing scope is used
                  Common\Consoles_App.cpp(3223) : definition of 'i' ignored
@@ -96,7 +97,6 @@
      1>Common\Consoles_App.cpp(3252): warning C4258: 'i' : definition from the for loop is ignored; the definition from the enclosing scope is used
                  Common\Consoles_App.cpp(3223) : definition of 'i' ignored
                  Common\Consoles_App.cpp(2459) : definition of 'i' used
-         CompoundGameRuleDefinition.cpp
          ConsoleGenerateStructure.cpp
          ConsoleSchematicFile.cpp
          GameRule.cpp
@@ -192,9 +192,9 @@
          TutorialTask.cpp
          UseItemTask.cpp
          UseTileTask.cpp
-         XuiCraftingTask.cpp
      1>Common\Tutorial\Tutorial.cpp(1641): warning C4018: '>' : signed/unsigned mismatch
      1>Common\Tutorial\Tutorial.cpp(1642): warning C4018: '>' : signed/unsigned mismatch
+         XuiCraftingTask.cpp
          IUIScene_AbstractContainerMenu.cpp
          IUIScene_AnvilMenu.cpp
          IUIScene_BrewingMenu.cpp
@@ -203,12 +203,12 @@
          IUIScene_CreativeMenu.cpp
          IUIScene_DispenserMenu.cpp
          IUIScene_EnchantingMenu.cpp
-         IUIScene_FurnaceMenu.cpp
      1>Common\UI\IUIScene_CreativeMenu.cpp(621): warning C4267: '+=' : conversion from 'size_t' to 'unsigned int', possible loss of data
      1>Common\UI\IUIScene_CreativeMenu.cpp(632): warning C4267: '+=' : conversion from 'size_t' to 'unsigned int', possible loss of data
      1>Common\UI\IUIScene_CreativeMenu.cpp(668): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\IUIScene_CreativeMenu.cpp(670): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\IUIScene_CreativeMenu.cpp(690): warning C4018: '>=' : signed/unsigned mismatch
+         IUIScene_FurnaceMenu.cpp
      1>Common\UI\IUIScene_CreativeMenu.cpp(862): warning C4018: '>=' : signed/unsigned mismatch
          IUIScene_InventoryMenu.cpp
          IUIScene_PauseMenu.cpp
@@ -221,10 +221,10 @@
          UIBitmapFont.cpp
      1>Common\UI\UIBitmapFont.cpp(324): warning C4244: '=' : conversion from 'float' to 'S32', possible loss of data
          UIComponent_Chat.cpp
-         UIComponent_DebugUIConsole.cpp
      1>Common\UI\IUIScene_TradingMenu.cpp(164): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\IUIScene_TradingMenu.cpp(212): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\IUIScene_TradingMenu.cpp(242): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
+         UIComponent_DebugUIConsole.cpp
          UIComponent_DebugUIMarketingGuide.cpp
          UIComponent_Logo.cpp
          UIComponent_MenuBackground.cpp
@@ -251,8 +251,8 @@
      1>Common\UI\UIControl_Base.cpp(98): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
          UIControl_Button.cpp
          UIControl_ButtonList.cpp
-         UIControl_CheckBox.cpp
      1>Common\UI\UIControl_BitmapIcon.cpp(23): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
+         UIControl_CheckBox.cpp
          UIControl_Cursor.cpp
      1>Common\UI\UIControl_Button.cpp(31): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_ButtonList.cpp(103): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
@@ -277,6 +277,7 @@
      1>Common\UI\UIControl_Label.cpp(44): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
          UIControl_MinecraftPlayer.cpp
          UIControl_PlayerList.cpp
+         UIControl_PlayerSkinPreview.cpp
      1>Common\UI\UIControl_LeaderboardList.cpp(58): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_LeaderboardList.cpp(64): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_LeaderboardList.cpp(130): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
@@ -287,7 +288,6 @@
      1>Common\UI\UIControl_LeaderboardList.cpp(190): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_LeaderboardList.cpp(203): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_LeaderboardList.cpp(216): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
-         UIControl_PlayerSkinPreview.cpp
      1>Common\UI\UIControl_PlayerSkinPreview.cpp(69): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
      1>Common\UI\UIControl_PlayerSkinPreview.cpp(157): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
      1>Common\UI\UIControl_PlayerSkinPreview.cpp(162): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
@@ -306,13 +306,13 @@
      1>Common\UI\UIControl_Slider.cpp(39): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_Slider.cpp(107): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIControl_SlotList.cpp(41): warning C4018: '<' : signed/unsigned mismatch
-     1>Common\UI\UIControl_SpaceIndicatorBar.cpp(40): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
-     1>Common\UI\UIControl_TextInput.cpp(34): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
          UIControl_TexturePackList.cpp
+     1>Common\UI\UIControl_SpaceIndicatorBar.cpp(40): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
          UIFontData.cpp
      1>Common\UI\UIFontData.cpp(196): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIFontData.cpp(198): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIFontData.cpp(243): warning C4018: '<' : signed/unsigned mismatch
+     1>Common\UI\UIControl_TextInput.cpp(34): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
          UIGroup.cpp
          UILayer.cpp
          UIScene.cpp
@@ -321,6 +321,7 @@
      1>Common\UI\UIControl_TexturePackList.cpp(69): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIControl_TexturePackList.cpp(128): warning C4800: 'rrbool' : forcing value to bool 'true' or 'false' (performance warning)
      1>Common\UI\UIControl_TexturePackList.cpp(130): warning C4800: 'S32' : forcing value to bool 'true' or 'false' (performance warning)
+         UIScene_AnvilMenu.cpp
      1>Common\UI\UILayer.cpp(55): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\UILayer.cpp(87): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\UILayer.cpp(108): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
@@ -333,7 +334,6 @@
      1>Common\UI\UIScene.cpp(727): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>Common\UI\UIScene.cpp(1073): warning C4800: 'rrbool' : forcing value to bool 'true' or 'false' (performance warning)
      1>Common\UI\UIScene.cpp(1151): warning C4800: 'rrbool' : forcing value to bool 'true' or 'false' (performance warning)
-         UIScene_AnvilMenu.cpp
      1>Common\UI\UIScene_AbstractContainerMenu.cpp(93): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AbstractContainerMenu.cpp(94): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AbstractContainerMenu.cpp(95): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -343,7 +343,6 @@
      1>Common\UI\UIScene_AbstractContainerMenu.cpp(181): warning C4244: 'initializing' : conversion from 'float' to 'S32', possible loss of data
      1>Common\UI\UIScene_AbstractContainerMenu.cpp(182): warning C4244: 'initializing' : conversion from 'float' to 'S32', possible loss of data
          UIScene_BrewingStandMenu.cpp
-         UIScene_ConnectingProgress.cpp
      1>Common\UI\UIScene_AnvilMenu.cpp(161): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AnvilMenu.cpp(162): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AnvilMenu.cpp(165): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -369,7 +368,9 @@
      1>Common\UI\UIScene_AnvilMenu.cpp(217): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AnvilMenu.cpp(218): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_AnvilMenu.cpp(365): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
+         UIScene_ConnectingProgress.cpp
          UIScene_ContainerMenu.cpp
+         UIScene_ControlsMenu.cpp
      1>Common\UI\UIScene_ConnectingProgress.cpp(97): warning C4244: 'initializing' : conversion from '__int64' to 'int', possible loss of data
      1>Common\UI\UIScene_BrewingStandMenu.cpp(169): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_BrewingStandMenu.cpp(170): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -395,7 +396,6 @@
      1>Common\UI\UIScene_BrewingStandMenu.cpp(222): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_BrewingStandMenu.cpp(225): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_BrewingStandMenu.cpp(226): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
-         UIScene_ControlsMenu.cpp
      1>Common\UI\UIScene_ContainerMenu.cpp(125): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_ContainerMenu.cpp(126): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_ContainerMenu.cpp(129): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -409,12 +409,11 @@
      1>Common\UI\UIScene_ContainerMenu.cpp(157): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_ContainerMenu.cpp(158): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
          UIScene_CraftingMenu.cpp
-         UIScene_CreateWorldMenu.cpp
      1>Common\UI\UIScene_ControlsMenu.cpp(56): warning C4800: 'unsigned char' : forcing value to bool 'true' or 'false' (performance warning)
      1>Common\UI\UIScene_ControlsMenu.cpp(57): warning C4800: 'unsigned char' : forcing value to bool 'true' or 'false' (performance warning)
+         UIScene_CreateWorldMenu.cpp
          UIScene_CreativeMenu.cpp
          UIScene_Credits.cpp
-         UIScene_DLCMainMenu.cpp
      1>Common\UI\UIScene_CreativeMenu.cpp(172): warning C4244: 'initializing' : conversion from '__int64' to 'int', possible loss of data
      1>Common\UI\UIScene_CreativeMenu.cpp(287): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_CreativeMenu.cpp(288): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -460,6 +459,7 @@
      1>Common\UI\UIScene_CreativeMenu.cpp(380): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_CreativeMenu.cpp(383): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_CreativeMenu.cpp(384): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
+         UIScene_DLCMainMenu.cpp
      1>Common\UI\UIScene_CreateWorldMenu.cpp(128): warning C4800: 'BOOL' : forcing value to bool 'true' or 'false' (performance warning)
      1>Common\UI\UIScene_CreateWorldMenu.cpp(166): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIScene_CreateWorldMenu.cpp(393): warning C4805: '!=' : unsafe mix of type 'BOOL' and type 'bool' in operation
@@ -477,6 +477,7 @@
          UIScene_DebugSetCamera.cpp
          UIScene_DispenserMenu.cpp
          UIScene_EULA.cpp
+         UIScene_EnchantingMenu.cpp
      1>Common\UI\UIScene_DispenserMenu.cpp(101): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_DispenserMenu.cpp(102): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_DispenserMenu.cpp(105): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -489,20 +490,10 @@
      1>Common\UI\UIScene_DispenserMenu.cpp(129): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_DispenserMenu.cpp(132): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_DispenserMenu.cpp(133): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
-         UIScene_EnchantingMenu.cpp
      1>Common\UI\UIScene_EULA.cpp(52): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\UIScene_EULA.cpp(55): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
          UIScene_EndPoem.cpp
          UIScene_FullscreenProgress.cpp
-     1>Common\UI\UIScene_DebugOverlay.cpp(29): warning C4244: 'initializing' : conversion from '__int64' to 'float', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(31): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(60): warning C4018: '<=' : signed/unsigned mismatch
-     1>Common\UI\UIScene_DebugOverlay.cpp(169): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(177): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(186): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(244): warning C4244: 'argument' : conversion from 'F64' to '__int64', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(245): warning C4244: 'argument' : conversion from 'F64' to '__int64', possible loss of data
-     1>Common\UI\UIScene_DebugOverlay.cpp(248): warning C4244: 'initializing' : conversion from 'F64' to 'float', possible loss of data
      1>Common\UI\UIScene_EnchantingMenu.cpp(106): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_EnchantingMenu.cpp(107): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_EnchantingMenu.cpp(110): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
@@ -527,9 +518,18 @@
      1>Common\UI\UIScene_EnchantingMenu.cpp(158): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_EnchantingMenu.cpp(161): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_EnchantingMenu.cpp(162): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(29): warning C4244: 'initializing' : conversion from '__int64' to 'float', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(31): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(60): warning C4018: '<=' : signed/unsigned mismatch
+     1>Common\UI\UIScene_DebugOverlay.cpp(169): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(177): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(186): warning C4244: 'initializing' : conversion from 'F64' to 'int', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(244): warning C4244: 'argument' : conversion from 'F64' to '__int64', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(245): warning C4244: 'argument' : conversion from 'F64' to '__int64', possible loss of data
+     1>Common\UI\UIScene_DebugOverlay.cpp(248): warning C4244: 'initializing' : conversion from 'F64' to 'float', possible loss of data
+     1>Common\UI\UIScene_FullscreenProgress.cpp(61): warning C4800: 'BOOL' : forcing value to bool 'true' or 'false' (performance warning)
      1>Common\UI\UIScene_EndPoem.cpp(82): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>Common\UI\UIScene_EndPoem.cpp(131): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
-     1>Common\UI\UIScene_FullscreenProgress.cpp(61): warning C4800: 'BOOL' : forcing value to bool 'true' or 'false' (performance warning)
          UIScene_FurnaceMenu.cpp
          UIScene_HUD.cpp
          UIScene_HelpAndOptionsMenu.cpp
@@ -554,11 +554,11 @@
      1>Common\UI\UIScene_FurnaceMenu.cpp(178): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_FurnaceMenu.cpp(179): warning C4244: '=' : conversion from 'S32' to 'float', possible loss of data
      1>Common\UI\UIScene_HUD.cpp(135): warning C4244: 'argument' : conversion from 'F64' to 'S32', possible loss of data
+         UIScene_HowToPlay.cpp
      1>Common\UI\UIScene_HUD.cpp(539): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIScene_HUD.cpp(569): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIScene_HUD.cpp(743): warning C4267: '=' : conversion from 'size_t' to 'S32', possible loss of data
      1>Common\UI\UIScene_HUD.cpp(898): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
-         UIScene_HowToPlay.cpp
          UIScene_HowToPlayMenu.cpp
          UIScene_InGameHostOptionsMenu.cpp
      1>Common\UI\UIScene_HowToPlay.cpp(289): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
@@ -624,13 +624,13 @@
      1>Common\UI\UIScene_LeaderboardsMenu.cpp(989): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIScene_LeaderboardsMenu.cpp(1004): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
          UIScene_MessageBox.cpp
+         UIScene_PauseMenu.cpp
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(594): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(606): warning C4018: '<' : signed/unsigned mismatch
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(1214): warning C4244: '=' : conversion from 'F64' to 'int', possible loss of data
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(1218): warning C4244: '=' : conversion from 'F64' to 'int', possible loss of data
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(1692): warning C4101: 'hr' : unreferenced local variable
      1>Common\UI\UIScene_LoadOrJoinMenu.cpp(1901): warning C4244: 'argument' : conversion from '__int64' to 'unsigned int', possible loss of data
-         UIScene_PauseMenu.cpp
          UIScene_QuadrantSignin.cpp
          UIScene_ReinstallMenu.cpp
          UIScene_SaveMessage.cpp
@@ -664,9 +664,9 @@
          ConfirmScreen.cpp
          ConsoleInput.cpp
          ControlsScreen.cpp
+         CowModel.cpp
      1>CompassTexture.cpp(86): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>CompassTexture.cpp(99): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
-         CowModel.cpp
          CowRenderer.cpp
          CreateWorldScreen.cpp
          CreeperModel.cpp
@@ -711,7 +711,7 @@
      1>EnderChestRenderer.cpp(40): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
          EnderDragonRenderer.cpp
          EnderParticle.cpp
-         EndermanModel.cpp
+     1>EnderParticle.cpp(20): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>DripParticle.cpp(24): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>DripParticle.cpp(25): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>DripParticle.cpp(68): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
@@ -720,12 +720,12 @@
      1>DripParticle.cpp(83): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>DripParticle.cpp(84): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>DripParticle.cpp(85): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
-     1>EnderParticle.cpp(20): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
-         EndermanRenderer.cpp
      1>EnderDragonRenderer.cpp(27): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         EndermanModel.cpp
      1>EnderDragonRenderer.cpp(211): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
      1>EnderDragonRenderer.cpp(212): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
      1>EnderDragonRenderer.cpp(214): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
+         EndermanRenderer.cpp
          EntityRenderDispatcher.cpp
          EntityRenderer.cpp
          EntityTileRenderer.cpp
@@ -733,14 +733,14 @@
          ErrorScreen.cpp
          ExperienceOrbRenderer.cpp
          ExplodeParticle.cpp
-     1>ExplodeParticle.cpp(18): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
-     1>ExplodeParticle.cpp(19): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
-     1>ExplodeParticle.cpp(20): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
-         Extrax64Stubs.cpp
      1>ExperienceOrbRenderer.cpp(86): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>ExperienceOrbRenderer.cpp(87): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>ExperienceOrbRenderer.cpp(88): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>ExperienceOrbRenderer.cpp(89): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+     1>ExplodeParticle.cpp(18): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>ExplodeParticle.cpp(19): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>ExplodeParticle.cpp(20): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+         Extrax64Stubs.cpp
      1>Extrax64Stubs.cpp(206): warning C4244: 'return' : conversion from '__int64' to 'int', possible loss of data
          FallingTileRenderer.cpp
          FileTexturePack.cpp
@@ -749,6 +749,7 @@
          FlameParticle.cpp
          FolderTexturePack.cpp
          Font.cpp
+         FootstepParticle.cpp
      1>Font.cpp(130): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>Font.cpp(131): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>Font.cpp(136): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
@@ -757,7 +758,6 @@
      1>Font.cpp(265): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
      1>Font.cpp(266): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
      1>Font.cpp(482): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
-         FootstepParticle.cpp
          Frustum.cpp
          FrustumCuller.cpp
          FrustumData.cpp
@@ -780,8 +780,6 @@
          HumanoidMobRenderer.cpp
      1>Gui.cpp(752): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
      1>Gui.cpp(766): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
-     1>GameRenderer.cpp(853): warning C4305: '*=' : truncation from 'double' to 'float'
-     1>GameRenderer.cpp(854): warning C4305: '*=' : truncation from 'double' to 'float'
      1>Gui.cpp(1297): warning C4018: '<=' : signed/unsigned mismatch
      1>Gui.cpp(1362): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>Gui.cpp(1374): warning C4244: 'return' : conversion from 'int' to 'float', possible loss of data
@@ -789,6 +787,12 @@
      1>Gui.cpp(1450): warning C4244: 'initializing' : conversion from 'float' to '__int64', possible loss of data
      1>Gui.cpp(1491): warning C4018: '<' : signed/unsigned mismatch
      1>Gui.cpp(1498): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+     1>GameRenderer.cpp(853): warning C4305: '*=' : truncation from 'double' to 'float'
+     1>GameRenderer.cpp(854): warning C4305: '*=' : truncation from 'double' to 'float'
+         HumanoidModel.cpp
+     1>HumanoidModel.cpp(52): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>HumanoidModel.cpp(96): warning C4305: 'argument' : truncation from 'double' to 'float'
+     1>HumanoidModel.cpp(101): warning C4305: 'argument' : truncation from 'double' to 'float'
      1>GameRenderer.cpp(1606): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>GameRenderer.cpp(1607): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
      1>GameRenderer.cpp(1712): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
@@ -812,10 +816,6 @@
      1>GameRenderer.cpp(1911): warning C4244: '*=' : conversion from 'double' to 'float', possible loss of data
      1>GameRenderer.cpp(1912): warning C4244: '*=' : conversion from 'double' to 'float', possible loss of data
      1>GameRenderer.cpp(1913): warning C4244: '*=' : conversion from 'double' to 'float', possible loss of data
-         HumanoidModel.cpp
-     1>HumanoidModel.cpp(52): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
-     1>HumanoidModel.cpp(96): warning C4305: 'argument' : truncation from 'double' to 'float'
-     1>HumanoidModel.cpp(101): warning C4305: 'argument' : truncation from 'double' to 'float'
          InBedChatScreen.cpp
          Input.cpp
          ItemFrameRenderer.cpp
@@ -880,11 +880,11 @@
                      _Ty=Player,
                      _Ux=Player
                  ]
+         JoinMultiplayerScreen.cpp
      1>ItemRenderer.cpp(393): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>ItemRenderer.cpp(439): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>ItemRenderer.cpp(491): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
      1>ItemRenderer.cpp(495): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
-         JoinMultiplayerScreen.cpp
          KeyMapping.cpp
          LargeChestModel.cpp
          LavaParticle.cpp
@@ -914,30 +914,30 @@
          ModelPart.cpp
          MushroomCowRenderer.cpp
          NameEntryScreen.cpp
+         NetherPortalParticle.cpp
+         NoteParticle.cpp
      1>LevelRenderer.cpp(783): warning C4018: '<' : signed/unsigned mismatch
      1>LevelRenderer.cpp(1023): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>LevelRenderer.cpp(1209): warning C4244: 'argument' : conversion from 'const unsigned int' to 'float', possible loss of data
-     1>LevelRenderer.cpp(1816): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
-     1>LevelRenderer.cpp(1826): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
-         NetherPortalParticle.cpp
-         NoteParticle.cpp
-     1>LevelRenderer.cpp(2747): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
-     1>LevelRenderer.cpp(2754): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
-     1>LevelRenderer.cpp(2777): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
      1>NoteParticle.cpp(28): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>NoteParticle.cpp(29): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>NoteParticle.cpp(30): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>LevelRenderer.cpp(1816): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>LevelRenderer.cpp(1826): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
          OffsettedRenderList.cpp
          Options.cpp
          OptionsScreen.cpp
+     1>LevelRenderer.cpp(2747): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
+     1>LevelRenderer.cpp(2754): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>LevelRenderer.cpp(2777): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
      1>LevelRenderer.cpp(3622): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
          OzelotModel.cpp
          OzelotRenderer.cpp
          PaintingRenderer.cpp
          Particle.cpp
+     1>PaintingRenderer.cpp(129): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
          ParticleEngine.cpp
          PauseScreen.cpp
-     1>PaintingRenderer.cpp(129): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
          PendingConnection.cpp
          PigModel.cpp
          PigRenderer.cpp
@@ -952,11 +952,11 @@
      1>PlayerConnection.cpp(1213): warning C4018: '<' : signed/unsigned mismatch
      1>PlayerConnection.cpp(1369): warning C4800: 'unsigned int' : forcing value to bool 'true' or 'false' (performance warning)
      1>PlayerConnection.cpp(1370): warning C4800: 'unsigned int' : forcing value to bool 'true' or 'false' (performance warning)
-         Polygon.cpp
      1>PlayerList.cpp(305): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
      1>PlayerList.cpp(311): warning C4244: 'argument' : conversion from 'double' to 'float', possible loss of data
-         PreStitchedTextureMap.cpp
      1>PlayerList.cpp(983): warning C4800: 'unsigned int' : forcing value to bool 'true' or 'false' (performance warning)
+         Polygon.cpp
+         PreStitchedTextureMap.cpp
          ProgressRenderer.cpp
          QuadrupedModel.cpp
          Rect2i.cpp
@@ -973,8 +973,8 @@
          SelectWorldScreen.cpp
          ServerChunkCache.cpp
          ServerCommandDispatcher.cpp
-         ServerConnection.cpp
      1>ServerChunkCache.cpp(48): warning C4018: '<' : signed/unsigned mismatch
+         ServerConnection.cpp
          ServerLevel.cpp
          ServerLevelListener.cpp
          ServerPlayer.cpp
@@ -992,16 +992,16 @@
          SilverfishRenderer.cpp
          SimpleIcon.cpp
          SkeletonHeadModel.cpp
-     1>SkeletonHeadModel.cpp(13): warning C4305: 'argument' : truncation from 'double' to 'float'
          SkeletonModel.cpp
+     1>SkeletonHeadModel.cpp(13): warning C4305: 'argument' : truncation from 'double' to 'float'
          SkullTileRenderer.cpp
          SlideButton.cpp
          SlimeModel.cpp
          SlimeRenderer.cpp
          SmallButton.cpp
          SmokeParticle.cpp
-     1>SmokeParticle.cpp(16): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
          SnowManModel.cpp
+     1>SmokeParticle.cpp(16): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
          SnowManRenderer.cpp
          SnowShovelParticle.cpp
          SpellParticle.cpp
@@ -1052,6 +1052,7 @@
          TitleScreen.cpp
          TntRenderer.cpp
          TrackedEntity.cpp
+         User.cpp
      1>TileRenderer.cpp(211): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>TileRenderer.cpp(212): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
      1>TileRenderer.cpp(213): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
@@ -1201,7 +1202,6 @@
      1>TileRenderer.cpp(2601): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
      1>TileRenderer.cpp(2602): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
      1>TileRenderer.cpp(2603): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
-         User.cpp
      1>TileRenderer.cpp(2988): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>TileRenderer.cpp(2989): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
      1>TileRenderer.cpp(2990): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
@@ -1416,7 +1416,6 @@
      1>Minecraft.cpp(3278): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
      1>Minecraft.cpp(3286): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
      1>ClientConnection.cpp(896): warning C4018: '<' : signed/unsigned mismatch
-         MultiPlayerGameMode.cpp
      1>ClientConnection.cpp(1298): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>ClientConnection.cpp(1306): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>ClientConnection.cpp(1311): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
@@ -1424,23 +1423,24 @@
      1>ClientConnection.cpp(1455): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>ClientConnection.cpp(1460): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
      1>ClientConnection.cpp(1603): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+         MultiPlayerGameMode.cpp
      1>MinecraftServer.cpp(311): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
      1>MinecraftServer.cpp(366): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
-     1>MinecraftServer.cpp(410): warning C4244: 'argument' : conversion from '__int64' to 'DWORD', possible loss of data
-     1>MinecraftServer.cpp(555): warning C4018: '<' : signed/unsigned mismatch
-     1>MinecraftServer.cpp(1274): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
-     1>MinecraftServer.cpp(1647): warning C4018: '>=' : signed/unsigned mismatch
      1>ClientConnection.cpp(2979): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
      1>ClientConnection.cpp(2981): warning C4244: 'argument' : conversion from 'short' to 'unsigned char', possible loss of data
      1>ClientConnection.cpp(2991): warning C4244: 'argument' : conversion from 'short' to 'BYTE', possible loss of data
      1>ClientConnection.cpp(3043): warning C4800: 'unsigned int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>MinecraftServer.cpp(410): warning C4244: 'argument' : conversion from '__int64' to 'DWORD', possible loss of data
+     1>MinecraftServer.cpp(555): warning C4018: '<' : signed/unsigned mismatch
+     1>MinecraftServer.cpp(1274): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+     1>MinecraftServer.cpp(1647): warning C4018: '>=' : signed/unsigned mismatch
          MultiPlayerLevel.cpp
          MultiPlayerLocalPlayer.cpp
          ShutdownManager.cpp
          StatsCounter.cpp
          WindowsLeaderboardManager.cpp
-     1>MultiPlayerLocalPlayer.cpp(321): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
          Windows64_App.cpp
+     1>MultiPlayerLocalPlayer.cpp(321): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
      1>StatsCounter.cpp(213): warning C4267: 'initializing' : conversion from 'size_t' to 'unsigned int', possible loss of data
      1>MultiPlayerLevel.cpp(636): warning C4305: '+=' : truncation from 'double' to 'float'
      1>MultiPlayerLevel.cpp(640): warning C4305: '-=' : truncation from 'double' to 'float'
@@ -1449,7 +1449,7 @@
      1>MultiPlayerLevel.cpp(749): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
          Windows64_Minecraft.cpp
          NetworkPlayerXbox.cpp
-     1>e:\project lce\minecraft.client\windows64\windows64_minecraft.cpp(1166): warning C4715: 'WinMain' : not all control paths return a value
+     1>e:\project lce\minecraft.client\windows64\windows64_minecraft.cpp(1168): warning C4715: 'WinMain' : not all control paths return a value
        Link:
          D:\Visual Studio 2012\VC\bin\x86_amd64\link.exe /ERRORREPORT:PROMPT /OUT:"E:\Project LCE\x64\Release\Minecraft.Client.exe" /INCREMENTAL d3d11.lib ..\Minecraft.World\x64_Release\Minecraft.World.lib XInput9_1_0.lib Windows64\Iggy\lib\iggy_w64.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:\Project LCE\x64\Release\Minecraft.Client.pdb" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"E:\Project LCE\x64\Release\Minecraft.Client.lib" /MACHINE:X64 x64\Release\MinecraftWindows.res
          x64\Release\AbstractTexturePack.obj
@@ -2437,9 +2437,9 @@
          67 File(s) copied
          288 File(s) copied
          83 File(s) copied
-         3 File(s) copied
+         2 File(s) copied
      1>Done Building Project "E:\Project LCE\Minecraft.Client\Minecraft.Client.vcxproj" (Build target(s)).
 
 Build succeeded.
 
-Time Elapsed 00:02:35.52
+Time Elapsed 00:02:47.70
