@@ -18,6 +18,7 @@ Input::Input()
 
 	lReset = false;
     rReset = false;
+	m_gamepadSneaking = false;
 }
 
 void Input::tick(LocalPlayer *player)
@@ -39,6 +40,25 @@ void Input::tick(LocalPlayer *player)
 		ya = InputManager.GetJoypadStick_LY(iPad);
 	else
 		ya = 0.0f;
+
+	// port from mcconsoles
+ 	#ifdef _WINDOWS64
+		// WASD movement (combine with gamepad)
+		if (iPad == 0)
+		{
+			float kbX = 0.0f, kbY = 0.0f;
+			if (KMInput.IsKeyDown('W')) kbY += 1.0f;
+			if (KMInput.IsKeyDown('S')) kbY -= 1.0f;
+			if (KMInput.IsKeyDown('A')) kbX += 1.0f;  // inverted like gamepad
+			if (KMInput.IsKeyDown('D')) kbX -= 1.0f;
+			// Normalize diagonal
+			if (kbX != 0.0f && kbY != 0.0f) { kbX *= 0.707f; kbY *= 0.707f; }
+			if (pMinecraft->localgameModes[iPad]->isInputAllowed(MINECRAFT_ACTION_LEFT) || pMinecraft->localgameModes[iPad]->isInputAllowed(MINECRAFT_ACTION_RIGHT))
+				xa = max(min(xa + kbX, 1.0f), -1.0f);
+			if (pMinecraft->localgameModes[iPad]->isInputAllowed(MINECRAFT_ACTION_FORWARD) || pMinecraft->localgameModes[iPad]->isInputAllowed(MINECRAFT_ACTION_BACKWARD))
+				ya = max(min(ya + kbY, 1.0f), -1.0f);
+		}
+	#endif
 
 #ifndef _CONTENT_PACKAGE
 	if (app.GetFreezePlayers())

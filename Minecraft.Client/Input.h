@@ -19,4 +19,5 @@ private:
 	
     bool lReset;
     bool rReset;
+	bool m_gamepadSneaking;
 };

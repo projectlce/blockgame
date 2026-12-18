@@ -79,6 +79,10 @@ BOOL g_bWidescreen = TRUE;
 int g_iScreenWidth = 1920;
 int g_iScreenHeight = 1080;
 
+// fullscreen toggle
+static bool g_isFullscreen = false;
+static WINDOWPLACEMENT g_wpPrev = {sizeof(g_wpPrev)};
+
 void DefineActions(void)
 {
 	// The app needs to define the actions required, and the possible mappings for these
@@ -339,6 +343,74 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
 	case WM_DESTROY:
 		PostQuitMessage(0);
 		break;
+	// Keyboard/Mouse input handling
+		case WM_KEYDOWN:
+			if (!(lParam & 0x40000000)) // ignore auto-repeat
+				KMInput.OnKeyDown(wParam);
+			break;
+		case WM_KEYUP:
+			KMInput.OnKeyUp(wParam);
+			break;
+		case WM_SYSKEYDOWN:
+			if (wParam == VK_MENU) // Alt key
+			{
+				if (!(lParam & 0x40000000))
+					KMInput.OnKeyDown(wParam);
+				return 0; // prevent default Alt behavior
+			}
+			return DefWindowProc(hWnd, message, wParam, lParam);
+		case WM_SYSKEYUP:
+			if (wParam == VK_MENU)
+			{
+				KMInput.OnKeyUp(wParam);
+				return 0;
+			}
+			return DefWindowProc(hWnd, message, wParam, lParam);
+		case WM_INPUT:
+			KMInput.OnRawMouseInput(lParam);
+			break;
+		case WM_LBUTTONDOWN:
+			KMInput.OnMouseButton(0, true);
+			break;
+		case WM_LBUTTONUP:
+			KMInput.OnMouseButton(0, false);
+			break;
+		case WM_RBUTTONDOWN:
+			KMInput.OnMouseButton(1, true);
+			break;
+		case WM_RBUTTONUP:
+			KMInput.OnMouseButton(1, false);
+			break;
+		case WM_MBUTTONDOWN:
+			KMInput.OnMouseButton(2, true);
+			break;
+		case WM_MBUTTONUP:
+			KMInput.OnMouseButton(2, false);
+			break;
+		case WM_MOUSEWHEEL:
+			KMInput.OnMouseWheel(GET_WHEEL_DELTA_WPARAM(wParam));
+			break;
+		case WM_MOUSEMOVE:
+			KMInput.OnMouseMove(GET_X_LPARAM(lParam), GET_Y_LPARAM(lParam));
+			break;
+
+		case WM_ACTIVATE:
+			if (LOWORD(wParam) == WA_INACTIVE)
+				KMInput.SetCapture(false);
+			break;
+		case WM_KILLFOCUS:
+			KMInput.SetCapture(false);
+			KMInput.ClearAllState();
+			break;
+		 		case WM_SETCURSOR:
+			// Hide the OS cursor when an Iggy/Flash menu is displayed (it has its own Flash cursor)
+			if (LOWORD(lParam) == HTCLIENT && !KMInput.IsCaptured() && ui.GetMenuDisplayed(0))
+			{
+				SetCursor(NULL);
+				return TRUE;
+			}
+			return DefWindowProc(hWnd, message, wParam, lParam);
+
 	default:
 		return DefWindowProc(hWnd, message, wParam, lParam);
 	}
@@ -362,7 +434,10 @@ ATOM MyRegisterClass(HINSTANCE hInstance)
 	wcex.cbWndExtra		= 0;
 	wcex.hInstance		= hInstance;
 	wcex.hIcon			= LoadIcon(hInstance, "Minecraft");
-	wcex.hCursor		= LoadCursor(NULL, IDC_ARROW);
+	wcex.hCursor		= LoadCursor(hInstance, MAKEINTRESOURCE(IDC_MINECRAFT_CURSOR));
+	if (!wcex.hCursor)
+		wcex.hCursor = LoadCursor(NULL, IDC_ARROW);
+
 	wcex.hbrBackground	= (HBRUSH)(COLOR_WINDOW+1);
 	wcex.lpszMenuName	= "Minecraft";
 	wcex.lpszClassName	= "MinecraftClass";
@@ -546,6 +621,7 @@ app.DebugPrintf("width: %d, height: %d\n", width, height);
 	hr = g_pd3dDevice->CreateTexture2D(&descDepth, NULL, &g_pDepthStencilBuffer);
 
 	D3D11_DEPTH_STENCIL_VIEW_DESC descDSView;
+	ZeroMemory(&descDSView, sizeof(descDSView));
 	descDSView.Format = DXGI_FORMAT_D24_UNORM_S8_UINT;
 	descDSView.ViewDimension = D3D11_DSV_DIMENSION_TEXTURE2D;
 	descDSView.Texture2D.MipSlice = 0;
@@ -585,6 +661,34 @@ void Render()
 	g_pImmediateContext->ClearRenderTargetView( g_pRenderTargetView, ClearColor );
 	g_pSwapChain->Present( 0, 0 );
 }
+
+void ToggleFullscreen()
+	{
+		DWORD dwStyle = GetWindowLong(g_hWnd, GWL_STYLE);
+		if (!g_isFullscreen)
+		{
+			MONITORINFO mi = { sizeof(mi) };
+			if (GetWindowPlacement(g_hWnd, &g_wpPrev) &&
+				GetMonitorInfo(MonitorFromWindow(g_hWnd, MONITOR_DEFAULTTOPRIMARY), &mi))
+			{
+				SetWindowLong(g_hWnd, GWL_STYLE, dwStyle & ~WS_OVERLAPPEDWINDOW);
+				SetWindowPos(g_hWnd, HWND_TOP,
+					mi.rcMonitor.left, mi.rcMonitor.top,
+					mi.rcMonitor.right - mi.rcMonitor.left,
+					mi.rcMonitor.bottom - mi.rcMonitor.top,
+					SWP_NOOWNERZORDER | SWP_FRAMECHANGED);
+			}
+		}
+		else
+		{
+			SetWindowLong(g_hWnd, GWL_STYLE, dwStyle | WS_OVERLAPPEDWINDOW);
+			SetWindowPlacement(g_hWnd, &g_wpPrev);
+			SetWindowPos(g_hWnd, NULL, 0, 0, 0, 0,
+				SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOOWNERZORDER | SWP_FRAMECHANGED);
+		}
+		g_isFullscreen = !g_isFullscreen;
+	}
+
 
 //--------------------------------------------------------------------------------------
 // Clean up the objects we've created
@@ -716,6 +820,9 @@ int APIENTRY _tWinMain(_In_ HINSTANCE hInstance,
 
 	// Set the number of possible joypad layouts that the user can switch between, and the number of actions
 	InputManager.Initialise(1,3,MINECRAFT_ACTION_MAX, ACTION_MAX_MENU);
+
+	// Initialize keyboard/mouse input
+	KMInput.Init(g_hWnd);
 
 	// Set the default joypad action mappings for Minecraft
 	DefineActions();
@@ -942,6 +1049,7 @@ int APIENTRY _tWinMain(_In_ HINSTANCE hInstance,
 		app.UpdateTime();
 		PIXBeginNamedEvent(0,"Input manager tick");
 		InputManager.Tick();
+		KMInput.Tick();
 		PIXEndNamedEvent();
 		PIXBeginNamedEvent(0,"Profile manager tick");
 		//		ProfileManager.Tick();
@@ -1069,6 +1177,33 @@ int APIENTRY _tWinMain(_In_ HINSTANCE hInstance,
 		RenderManager.Present();
 
 		ui.CheckMenuDisplayed();
+		// Update mouse capture: capture when in-game and no menu is open
+			{
+				static bool altToggleSuppressCapture = false;
+				bool shouldCapture = app.GetGameStarted() && !ui.GetMenuDisplayed(0) && pMinecraft->screen == NULL;
+				// Left Alt key toggles capture on/off for debugging
+				if (KMInput.IsKeyPressed(VK_MENU))
+				{
+					if (KMInput.IsCaptured()) { KMInput.SetCapture(false); altToggleSuppressCapture = true; }
+					else if (shouldCapture)   { KMInput.SetCapture(true);  altToggleSuppressCapture = false; }
+				}
+				else if (!shouldCapture)
+				{
+					if (KMInput.IsCaptured()) KMInput.SetCapture(false);
+					altToggleSuppressCapture = false;
+				}
+				else if (shouldCapture && !KMInput.IsCaptured() && GetFocus() == g_hWnd && !altToggleSuppressCapture)
+				{
+					KMInput.SetCapture(true);
+				}
+			}
+
+			// F11 toggles fullscreen
+			if (KMInput.IsKeyPressed(VK_F11))
+			{
+				ToggleFullscreen();
+			}
+
 #if 0
 		PIXBeginNamedEvent(0,"Profile load check");
 		// has the game defined profile data been changed (by a profile load)
@@ -1160,6 +1295,7 @@ int APIENTRY _tWinMain(_In_ HINSTANCE hInstance,
 		// Fix for #7318 - Title crashes after short soak in the leaderboards menu
 		// A memory leak was caused because the icon renderer kept creating new Vec3's because the pool wasn't reset
 		Vec3::resetPool();
+		KMInput.EndFrame();
 	}
 
 	// Free resources, unregister custom classes, and exit.

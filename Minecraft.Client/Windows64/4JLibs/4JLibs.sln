@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "4J_Input", "impls\Windows_Libs\Input\4J_Input.vcxproj", "{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B01}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "4J_Profile", "impls\Windows_Libs\Profile\4J_Profile.vcxproj", "{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B02}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "4J_Render_PC", "impls\Windows_Libs\Render\4J_Render_PC.vcxproj", "{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B03}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "4J_Storage", "impls\Windows_Libs\Storage\4J_Storage.vcxproj", "{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B01}.Debug|x64.ActiveCfg = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B01}.Debug|x64.Build.0 = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B01}.Release|x64.ActiveCfg = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B01}.Release|x64.Build.0 = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B02}.Debug|x64.ActiveCfg = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B02}.Debug|x64.Build.0 = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B02}.Release|x64.ActiveCfg = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B02}.Release|x64.Build.0 = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B03}.Debug|x64.ActiveCfg = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B03}.Debug|x64.Build.0 = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B03}.Release|x64.ActiveCfg = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B03}.Release|x64.Build.0 = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B04}.Debug|x64.ActiveCfg = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B04}.Debug|x64.Build.0 = Debug|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B04}.Release|x64.ActiveCfg = Release|x64
+		{6F1B7C52-3A0E-4B8D-9C11-2D5E8A0F4B04}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
