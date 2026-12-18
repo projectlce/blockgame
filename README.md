@@ -13,7 +13,7 @@
 
 </div>
 
-Project LCE is a faithful backporting project, which aims to reach the latest PS4 update, based on the original source leak of **Minecraft: Console Edition** *(December 17th 2014)*.
+Project LCE is a faithful backporting project, which aims to reach the latest PS4 update, based on the original source leak of **Minecraft: Console Edition** *(October 18th 2014)*.
 
 ![Static Badge](https://img.shields.io/badge/Current%20Title%20Update-18-green?style=flat-square&logo=git&logoColor=white)
 
