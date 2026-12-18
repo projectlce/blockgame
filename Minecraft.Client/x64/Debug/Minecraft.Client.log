@@ -1,0 +1,28 @@
+﻿Build started 12/18/2026 5:59:20 PM.
+     1>Project "E:\Project LCE\Minecraft.Client\Minecraft.Client.vcxproj" on node 2 (Build target(s)).
+     1>C:\Windows\Microsoft.NET\Framework\v4.0.30319\Microsoft.Common.Targets(1680,5): warning MSB3785: No SDKs were found. SDKReference items will not be resolved. If your application requires these references there may be compilation errors.
+     1>Link:
+         Minecraft.Client.vcxproj -> E:\Project LCE\x64\Debug\Minecraft.Client.exe
+       PostBuildEvent:
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\music" "E:\Project LCE\x64\Debug\music"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Windows64\GameHDD" "E:\Project LCE\x64\Debug\Windows64\GameHDD"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Common\Media" "E:\Project LCE\x64\Debug\Common\Media"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Common\res" "E:\Project LCE\x64\Debug\Common\res"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Common\Trial" "E:\Project LCE\x64\Debug\Common\Trial"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Common\Tutorial" "E:\Project LCE\x64\Debug\Common\Tutorial"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\DurangoMedia" "E:\Project LCE\x64\Debug\Windows64Media"
+         xcopy /q /y /i /s /e "E:\Project LCE\Minecraft.Client\Windows64Media" "E:\Project LCE\x64\Debug\Windows64Media"
+         :VCEnd
+         40 File(s) copied
+         1 File(s) copied
+         1068 File(s) copied
+         670 File(s) copied
+         3 File(s) copied
+         67 File(s) copied
+         288 File(s) copied
+         83 File(s) copied
+     1>Done Building Project "E:\Project LCE\Minecraft.Client\Minecraft.Client.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:02.48

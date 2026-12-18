@@ -1,0 +1,1610 @@
+﻿Build started 12/18/2026 5:50:34 PM.
+     1>Project "E:\Project LCE\Minecraft.World\Minecraft.World.vcxproj" on node 2 (Build target(s)).
+     1>C:\Windows\Microsoft.NET\Framework\v4.0.30319\Microsoft.Common.Targets(1680,5): warning MSB3785: No SDKs were found. SDKReference items will not be resolved. If your application requires these references there may be compilation errors.
+     1>ClCompile:
+         D:\Visual Studio 2012\VC\bin\x86_amd64\CL.exe /c /Zi /nologo /W3 /WX- /MP /Od /D _LARGE_WORLDS /D _DEBUG_MENUS_ENABLED /D _DEBUG /D _LIB /D _CRT_NON_CONFORMING_SWPRINTFS /D _CRT_SECURE_NO_WARNINGS /D _WINDOWS64 /D _MBCS /Gm- /EHsc /MTd /GS- /fp:precise /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"E:\Project LCE\Minecraft.World\\x64_Debug\Minecraft.World.pch" /Fo"x64_Debug\\" /Fd"x64_Debug\vc110.pdb" /Gd /TP /errorReport:prompt C4JThread.cpp ChestTile.cpp ChestTileEntity.cpp Chicken.cpp ChunkTilesUpdatePacket.cpp ChunkVisibilityAreaPacket.cpp ChunkVisibilityPacket.cpp Class.cpp ClayFeature.cpp ClayTile.cpp ClientCommandPacket.cpp ClientSideMerchant.cpp ClockItem.cpp ClothDyeRecipes.cpp ClothTile.cpp ClothTileItem.cpp CoalItem.cpp CocoaTile.cpp Color.cpp ColoredTileItem.cpp Command.cpp CommandDispatcher.cpp CommonStats.cpp CompassItem.cpp ComplexItem.cpp ComplexItemDataPacket.cpp CompoundContainer.cpp CompressedTileStorage.cpp Connection.cpp ConsoleSaveFileConverter.cpp ConsoleSaveFileInputStream.cpp ConsoleSaveFileOriginal.cpp ConsoleSaveFileOutputStream.cpp Container.cpp ContainerAckPacket.cpp ContainerButtonClickPacket.cpp ContainerClickPacket.cpp ContainerClosePacket.cpp ContainerMenu.cpp ContainerOpenPacket.cpp ContainerSetContentPacket.cpp ContainerSetDataPacket.cpp ContainerSetSlotPacket.cpp ControlledByPlayerGoal.cpp CoralTile.cpp Cow.cpp CraftItemPacket.cpp CraftingContainer.cpp CraftingMenu.cpp Creature.cpp Creeper.cpp CropTile.cpp CustomLevelSource.cpp CustomPayloadPacket.cpp DamageEnchantment.cpp DamageSource.cpp DataInputStream.cpp DataLayer.cpp DataOutputStream.cpp DeadBushFeature.cpp DeadBushTile.cpp DebugOptionsPacket.cpp DefaultGameModeCommand.cpp DefendVillageTargetGoal.cpp DelayedRelease.cpp DerivedLevelData.cpp DesertBiome.cpp DesertWellFeature.cpp DetectorRailTile.cpp DigDurabilityEnchantment.cpp DiggerItem.cpp DiggingEnchantment.cpp Dimension.cpp DiodeTile.cpp Direction.cpp DirectionalTile.cpp DirectoryLevelStorage.cpp DirectoryLevelStorageSource.cpp DirtTile.cpp DisconnectPacket.cpp DispenserTile.cpp DispenserTileEntity.cpp Distort.cpp DoorInfo.cpp DoorInteractGoal.cpp DoorItem.cpp DoorTile.cpp DownfallLayer.cpp DownfallMixerLayer.cpp DragonFireball.cpp DungeonFeature.cpp DyePowderItem.cpp EatTileGoal.cpp EggItem.cpp EggTile.cpp Emboss.cpp EmptyLevelChunk.cpp EnchantItemCommand.cpp EnchantedBookItem.cpp Enchantment.cpp EnchantmentCategory.cpp EnchantmentContainer.cpp EnchantmentHelper.cpp EnchantmentInstance.cpp EnchantmentMenu.cpp EnchantmentTableEntity.cpp EnchantmentTableTile.cpp EndPodiumFeature.cpp EnderChestTile.cpp EnderChestTileEntity.cpp EnderCrystal.cpp EnderDragon.cpp EnderEyeItem.cpp EnderMan.cpp EnderpearlItem.cpp Enemy.cpp Entity.cpp EntityActionAtPositionPacket.cpp EntityDamageSource.cpp EntityEventPacket.cpp EntityIO.cpp EntityPos.cpp EntityTile.cpp ExperienceCommand.cpp ExperienceItem.cpp ExperienceOrb.cpp ExplodePacket.cpp Explosion.cpp ExtremeHillsBiome.cpp EyeOfEnderSignal.cpp Facing.cpp FallingTile.cpp FarmTile.cpp FastNoise.cpp Feature.cpp FenceGateTile.cpp FenceTile.cpp File.cpp FileHeader.cpp FileInputStream.cpp FileOutputStream.cpp FireAspectEnchantment.cpp FireChargeItem.cpp FireTile.cpp Fireball.cpp FishingHook.cpp FishingRodItem.cpp FixedBiomeSource.cpp FlatLayer.cpp FlatLevelSource.cpp FleeSunGoal.cpp FlintAndSteelItem.cpp FlippedIcon.cpp FloatBuffer.cpp FloatGoal.cpp FlowerFeature.cpp FlowerPotTile.cpp FlyingMob.cpp FoliageColor.cpp FollowOwnerGoal.cpp FollowParentGoal.cpp FoodConstants.cpp FoodData.cpp FoodItem.cpp FoodRecipies.cpp ForestBiome.cpp FurnaceMenu.cpp FurnaceRecipes.cpp FurnaceResultSlot.cpp FurnaceTile.cpp FurnaceTileEntity.cpp FuzzyZoomLayer.cpp GameCommandPacket.cpp GameEventPacket.cpp GameModeCommand.cpp GeneralStat.cpp GenericStats.cpp GetInfoPacket.cpp Ghast.cpp Giant.cpp GiveItemCommand.cpp GlassTile.cpp GlobalEntity.cpp Goal.cpp GoalSelector.cpp GoldenAppleItem.cpp Golem.cpp GrassColor.cpp GrassTile.cpp GravelTile.cpp GroundBushFeature.cpp GrowMushroomIslandLayer.cpp HalfSlabTile.cpp HalfTransparentTile.cpp HangingEntity.cpp HangingEntityItem.cpp Hasher.cpp HatchetItem.cpp HeavyTile.cpp HellBiome.cpp HellDimension.cpp HellFireFeature.cpp HellFlatLevelSource.cpp HellPortalFeature.cpp HellRandomLevelSource.cpp HellSandTile.cpp HellSpringFeature.cpp HellStoneTile.cpp HitResult.cpp HoeItem.cpp HouseFeature.cpp HugeMushroomFeature.cpp HugeMushroomTile.cpp HurtByTargetGoal.cpp I18n.cpp IceBiome.cpp IceTile.cpp ImprovedNoise.cpp IndirectEntityDamageSource.cpp InputStream.cpp InputStreamReader.cpp InstantenousMobEffect.cpp IntBuffer.cpp IntCache.cpp InteractGoal.cpp InteractPacket.cpp Inventory.cpp InventoryMenu.cpp IslandLayer.cpp Item.cpp ItemEntity.cpp ItemFrame.cpp ItemInstance.cpp ItemStat.cpp JavaMath.cpp JumpControl.cpp JungleBiome.cpp KeepAlivePacket.cpp KickPlayerPacket.cpp KillCommand.cpp KnockbackEnchantment.cpp LadderTile.cpp LakeFeature.cpp Language.cpp LargeCaveFeature.cpp LargeFeature.cpp LargeHellCaveFeature.cpp LavaSlime.cpp Layer.cpp LeafTile.cpp LeafTileItem.cpp LeapAtTargetGoal.cpp Level.cpp LevelChunk.cpp LevelConflictException.cpp LevelData.cpp LevelEventPacket.cpp LevelSettings.cpp LevelSoundPacket.cpp LevelStorage.cpp LevelStorageProfilerDecorator.cpp LevelSummary.cpp LevelType.cpp LeverTile.cpp LightGemFeature.cpp LightGemTile.cpp LightningBolt.cpp LiquidTile.cpp LiquidTileDynamic.cpp LiquidTileStatic.cpp LockedChestTile.cpp LoginPacket.cpp LookAtPlayerGoal.cpp LookAtTradingPlayerGoal.cpp LookControl.cpp LootBonusEnchantment.cpp MakeLoveGoal.cpp MapItem.cpp MapItemSavedData.cpp Material.cpp MaterialColor.cpp McRegionChunkStorage.cpp McRegionLevelStorage.cpp McRegionLevelStorageSource.cpp MegaTreeFeature.cpp MeleeAttackGoal.cpp MelonTile.cpp MenuBackup.cpp MerchantContainer.cpp MerchantMenu.cpp MerchantRecipe.cpp MerchantRecipeList.cpp MerchantResultSlot.cpp MetalTile.cpp MilkBucketItem.cpp MineShaftFeature.cpp MineShaftPieces.cpp MineShaftStart.cpp Minecart.cpp MinecartItem.cpp Minecraft.World.cpp Mob.cpp MobCategory.cpp MobEffect.cpp MobEffectInstance.cpp MobSpawner.cpp MobSpawnerTile.cpp MobSpawnerTileEntity.cpp MockedLevelStorage.cpp Monster.cpp MonsterPlacerItem.cpp MonsterRoomFeature.cpp MoveControl.cpp MoveEntityPacket.cpp MoveEntityPacketSmall.cpp MoveIndoorsGoal.cpp MovePlayerPacket.cpp MoveThroughVillageGoal.cpp MoveTowardsRestrictionGoal.cpp MoveTowardsTargetGoal.cpp Mth.cpp MultiTextureTileItem.cpp Mushroom.cpp MushroomCow.cpp MushroomIslandBiome.cpp MusicTile.cpp MusicTileEntity.cpp MycelTile.cpp NbtIo.cpp NearestAttackableTargetGoal.cpp NetherBridgeFeature.cpp NetherBridgePieces.cpp NetherSphere.cpp NetherStalkTile.cpp Node.cpp NonTameRandomTargetGoal.cpp NotGateTile.cpp Npc.cpp ObsidianTile.cpp OcelotSitOnTileGoal.cpp OfferFlowerGoal.cpp OldChunkStorage.cpp OpenDoorGoal.cpp OreFeature.cpp OreRecipies.cpp OreTile.cpp OwnerHurtByTargetGoal.cpp OwnerHurtTargetGoal.cpp OxygenEnchantment.cpp Ozelot.cpp OzelotAttackGoal.cpp Packet.cpp PacketListener.cpp Painting.cpp PanicGoal.cpp Path.cpp PathFinder.cpp PathNavigation.cpp PathfinderMob.cpp PerformanceTimer.cpp PerlinNoise.cpp PerlinSimplexNoise.cpp PickaxeItem.cpp Pig.cpp PigZombie.cpp PineFeature.cpp PistonBaseTile.cpp PistonExtensionTile.cpp PistonMovingPiece.cpp PistonPieceEntity.cpp PistonTileItem.cpp PlainsBiome.cpp PlayGoal.cpp Player.cpp PlayerAbilitiesPacket.cpp PlayerActionPacket.cpp PlayerCommandPacket.cpp PlayerEnderChestContainer.cpp PlayerInfoPacket.cpp PlayerInputPacket.cpp PortalForcer.cpp PortalTile.cpp Pos.cpp PotatoTile.cpp PotionBrewing.cpp PotionItem.cpp PreLoginPacket.cpp PressurePlateTile.cpp PrimedTnt.cpp ProtectionEnchantment.cpp PumpkinFeature.cpp PumpkinTile.cpp QuartzBlockTile.cpp RailTile.cpp RainforestBiome.cpp Random.cpp RandomLevelSource.cpp RandomLookAroundGoal.cpp RandomPos.cpp RandomScatteredLargeFeature.cpp RandomStrollGoal.cpp Rarity.cpp ReadOnlyChunkCache.cpp Recipes.cpp RecordPlayerTile.cpp RecordingItem.cpp RedStoneDustTile.cpp RedStoneItem.cpp RedStoneOreTile.cpp RedlightTile.cpp ReedTile.cpp ReedsFeature.cpp Region.cpp RegionFile.cpp RegionFileCache.cpp RegionHillsLayer.cpp RemoveEntitiesPacket.cpp RemoveMobEffectPacket.cpp RepairContainer.cpp RepairMenu.cpp RepairResultSlot.cpp RespawnPacket.cpp RestrictOpenDoorGoal.cpp RestrictSunGoal.cpp ResultContainer.cpp ResultSlot.cpp RiverInitLayer.cpp RiverLayer.cpp RiverMixerLayer.cpp Rotate.cpp RotateHeadPacket.cpp SaddleItem.cpp SandFeature.cpp SandStoneTile.cpp Sapling.cpp SaplingTileItem.cpp SavedData.cpp SavedDataStorage.cpp Scale.cpp ScatteredFeaturePieces.cpp SeedFoodItem.cpp SeedItem.cpp Sensing.cpp ServerSettingsChangedPacket.cpp SetCarriedItemPacket.cpp SetCreativeModeSlotPacket.cpp SetEntityDataPacket.cpp SetEntityMotionPacket.cpp SetEquippedItemPacket.cpp SetExperiencePacket.cpp SetHealthPacket.cpp SetRidingPacket.cpp SetSpawnPositionPacket.cpp SetTimePacket.cpp ShapedRecipy.cpp ShapelessRecipy.cpp SharedConstants.cpp ShearsItem.cpp Sheep.cpp ShoreLayer.cpp ShovelItem.cpp SignItem.cpp SignTile.cpp SignTileEntity.cpp SignUpdatePacket.cpp Silverfish.cpp SimpleContainer.cpp SimplexNoise.cpp SitGoal.cpp Skeleton.cpp SkullItem.cpp SkullTile.cpp SkullTileEntity.cpp Slime.cpp Slot.cpp SmallFireball.cpp SmoothFloat.cpp SmoothLayer.cpp SmoothStoneBrickTile.cpp SmoothStoneBrickTileItem.cpp SmoothZoomLayer.cpp SnowMan.cpp SnowTile.cpp Snowball.cpp SnowballItem.cpp Socket.cpp SparseDataStorage.cpp SparseLightStorage.cpp Spider.cpp SpikeFeature.cpp Sponge.cpp SpringFeature.cpp SpringTile.cpp SpruceFeature.cpp Squid.cpp StairTile.cpp Stat.cpp Stats.cpp StemTile.cpp StoneMonsterTile.cpp StoneMonsterTileItem.cpp StoneSlabTile.cpp StoneSlabTileItem.cpp StoneTile.cpp StringHelpers.cpp StrongholdFeature.cpp StrongholdPieces.cpp StructureFeature.cpp StructurePiece.cpp StructureRecipies.cpp StructureStart.cpp SwampBiome.cpp SwampRiversLayer.cpp SwampTreeFeature.cpp SwellGoal.cpp SynchedEntityData.cpp Synth.cpp Tag.cpp TaigaBiome.cpp TakeFlowerGoal.cpp TakeItemEntityPacket.cpp TallGrass.cpp TallGrassFeature.cpp TamableAnimal.cpp TargetGoal.cpp TeleportEntityPacket.cpp TemperatureLayer.cpp TemperatureMixerLayer.cpp TemptGoal.cpp TextureAndGeometryChangePacket.cpp TextureAndGeometryPacket.cpp TextureChangePacket.cpp TexturePacket.cpp TheEndBiome.cpp TheEndBiomeDecorator.cpp TheEndDimension.cpp TheEndLevelRandomLevelSource.cpp TheEndPortal.cpp TheEndPortalFrameTile.cpp TheEndPortalTileEntity.cpp ThinFenceTile.cpp ThornsEnchantment.cpp ThreadName.cpp Throwable.cpp ThrownEgg.cpp ThrownEnderpearl.cpp ThrownExpBottle.cpp ThrownPotion.cpp TickNextTickData.cpp Tile.cpp TileDestructionPacket.cpp TileEntity.cpp TileEntityDataPacket.cpp TileEventData.cpp TileEventPacket.cpp TileItem.cpp TilePlanterItem.cpp TilePos.cpp TileUpdatePacket.cpp TimeCommand.cpp TntTile.cpp ToggleDownfallCommand.cpp ToolRecipies.cpp TopSnowTile.cpp TorchTile.cpp TradeItemPacket.cpp TradeWithPlayerGoal.cpp TransparentTile.cpp TrapDoorTile.cpp TrapMenu.cpp TreeFeature.cpp TreeTile.cpp TreeTileItem.cpp TripWireSourceTile.cpp TripWireTile.cpp UntouchingEnchantment.cpp UpdateGameRuleProgressPacket.cpp UpdateMobEffectPacket.cpp UpdateProgressPacket.cpp UseItemPacket.cpp Vec3.cpp Village.cpp VillageFeature.cpp VillagePieces.cpp VillageSiege.cpp Villager.cpp VillagerGolem.cpp Villages.cpp VineTile.cpp VinesFeature.cpp VoronoiZoom.cpp WallTile.cpp WaterAnimal.cpp WaterColor.cpp WaterLevelChunk.cpp WaterLilyTile.cpp WaterLilyTileItem.cpp WaterWorkerEnchantment.cpp WaterlilyFeature.cpp WeaponItem.cpp WeaponRecipies.cpp WebTile.cpp WeighedRandom.cpp WeighedTreasure.cpp Wolf.cpp WoodSlabTile.cpp WoodTile.cpp WoolCarpetTile.cpp WorkbenchTile.cpp XZPacket.cpp Zombie.cpp ZoomLayer.cpp compression.cpp system.cpp
+         C4JThread.cpp
+         ChestTile.cpp
+         ChestTileEntity.cpp
+         Chicken.cpp
+         ChunkTilesUpdatePacket.cpp
+         ChunkVisibilityAreaPacket.cpp
+         ChunkVisibilityPacket.cpp
+     1>Chicken.cpp(69): warning C4305: '*=' : truncation from 'double' to 'float'
+         Class.cpp
+         ClayFeature.cpp
+         ClayTile.cpp
+         ClientCommandPacket.cpp
+         ClientSideMerchant.cpp
+         ClockItem.cpp
+         ClothDyeRecipes.cpp
+         ClothTile.cpp
+         ClothTileItem.cpp
+         CoalItem.cpp
+         CocoaTile.cpp
+         Color.cpp
+         ColoredTileItem.cpp
+         Command.cpp
+     1>ColoredTileItem.cpp(55): warning C4018: '<' : signed/unsigned mismatch
+         CommandDispatcher.cpp
+         CommonStats.cpp
+         CompassItem.cpp
+         ComplexItem.cpp
+         ComplexItemDataPacket.cpp
+         CompoundContainer.cpp
+         CompressedTileStorage.cpp
+     1>CompoundContainer.cpp(39): warning C4018: '>=' : signed/unsigned mismatch
+         Connection.cpp
+         ConsoleSaveFileConverter.cpp
+         ConsoleSaveFileInputStream.cpp
+         ConsoleSaveFileOriginal.cpp
+         ConsoleSaveFileOutputStream.cpp
+         Container.cpp
+         ContainerAckPacket.cpp
+         ContainerButtonClickPacket.cpp
+         ContainerClickPacket.cpp
+         ContainerClosePacket.cpp
+         ContainerMenu.cpp
+         ContainerOpenPacket.cpp
+         ContainerSetContentPacket.cpp
+         ContainerSetDataPacket.cpp
+         ContainerSetSlotPacket.cpp
+         ControlledByPlayerGoal.cpp
+         CoralTile.cpp
+         Cow.cpp
+         CraftItemPacket.cpp
+         CraftingContainer.cpp
+         CraftingMenu.cpp
+     1>ControlledByPlayerGoal.cpp(83): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
+         Creature.cpp
+         Creeper.cpp
+         CropTile.cpp
+         CustomLevelSource.cpp
+         CustomPayloadPacket.cpp
+     1>CustomPayloadPacket.cpp(74): warning C4267: 'return' : conversion from 'size_t' to 'int', possible loss of data
+         DamageEnchantment.cpp
+         DamageSource.cpp
+         DataInputStream.cpp
+     1>DataInputStream.cpp(545): warning C4244: 'return' : conversion from '__int64' to 'int', possible loss of data
+         DataLayer.cpp
+         DataOutputStream.cpp
+         DeadBushFeature.cpp
+         DeadBushTile.cpp
+         DebugOptionsPacket.cpp
+         DefaultGameModeCommand.cpp
+         DefendVillageTargetGoal.cpp
+         DelayedRelease.cpp
+         DerivedLevelData.cpp
+         DesertBiome.cpp
+         DesertWellFeature.cpp
+         DetectorRailTile.cpp
+         DigDurabilityEnchantment.cpp
+         DiggerItem.cpp
+         DiggingEnchantment.cpp
+         Dimension.cpp
+         DiodeTile.cpp
+         Direction.cpp
+         DirectionalTile.cpp
+         DirectoryLevelStorage.cpp
+         DirectoryLevelStorageSource.cpp
+         DirtTile.cpp
+     1>Dimension.cpp(150): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Dimension.cpp(151): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Dimension.cpp(152): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+         DisconnectPacket.cpp
+         DispenserTile.cpp
+     1>DirectoryLevelStorage.cpp(140): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+     1>DirectoryLevelStorage.cpp(152): warning C4018: '<' : signed/unsigned mismatch
+         DispenserTileEntity.cpp
+     1>DirectoryLevelStorage.cpp(284): warning C4018: '<' : signed/unsigned mismatch
+     1>DirectoryLevelStorage.cpp(687): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+         Distort.cpp
+     1>DispenserTileEntity.cpp(137): warning C4018: '<' : signed/unsigned mismatch
+         DoorInfo.cpp
+         DoorInteractGoal.cpp
+         DoorItem.cpp
+         DoorTile.cpp
+         DownfallLayer.cpp
+         DownfallMixerLayer.cpp
+         DragonFireball.cpp
+         DungeonFeature.cpp
+         DyePowderItem.cpp
+         EatTileGoal.cpp
+     1>DragonFireball.cpp(52): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+         EggItem.cpp
+         EggTile.cpp
+         Emboss.cpp
+         EmptyLevelChunk.cpp
+         EnchantItemCommand.cpp
+         EnchantedBookItem.cpp
+         Enchantment.cpp
+     1>EnchantedBookItem.cpp(121): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+     1>EnchantedBookItem.cpp(137): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+         EnchantmentCategory.cpp
+         EnchantmentContainer.cpp
+         EnchantmentHelper.cpp
+         EnchantmentInstance.cpp
+         EnchantmentMenu.cpp
+         EnchantmentTableEntity.cpp
+         EnchantmentTableTile.cpp
+         EndPodiumFeature.cpp
+     1>EnchantmentMenu.cpp(167): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+         EnderChestTile.cpp
+         EnderChestTileEntity.cpp
+         EnderCrystal.cpp
+         EnderDragon.cpp
+         EnderEyeItem.cpp
+         EnderMan.cpp
+     1>EnderDragon.cpp(220): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(279): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(281): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(425): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(486): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(489): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(564): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(569): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(573): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(661): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(662): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(728): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(729): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(730): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         EnderpearlItem.cpp
+     1>EnderDragon.cpp(900): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>EnderDragon.cpp(1483): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>EnderDragon.cpp(1484): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>EnderDragon.cpp(1491): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>EnderDragon.cpp(1553): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1554): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1559): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1560): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1566): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1567): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+     1>EnderDragon.cpp(1802): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1852): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1902): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1909): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1912): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1916): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1917): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1926): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1929): warning C4244: '+=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1933): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderDragon.cpp(1934): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>EnderEyeItem.cpp(210): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+         Enemy.cpp
+         Entity.cpp
+         EntityActionAtPositionPacket.cpp
+         EntityDamageSource.cpp
+         EntityEventPacket.cpp
+         EntityIO.cpp
+         EntityPos.cpp
+         EntityTile.cpp
+         ExperienceCommand.cpp
+         ExperienceItem.cpp
+     1>D:\Visual Studio 2012\VC\include\memory(713): warning C4150: deletion of pointer to incomplete type 'Player'; no destructor called (ExperienceCommand.cpp)
+                 e:\project lce\minecraft.world\ItemInstance.h(9) : see declaration of 'Player'
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(499) : while compiling class template member function 'std::shared_ptr<_Ty>::shared_ptr(std::nullptr_t)'
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 ExperienceCommand.cpp(32) : see reference to function template instantiation 'std::shared_ptr<_Ty>::shared_ptr(std::nullptr_t)' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 e:\project lce\minecraft.client\common\gamerules\GameRuleDefinition.h(57) : see reference to class template instantiation 'std::shared_ptr<_Ty>' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+     1>D:\Visual Studio 2012\VC\include\memory(161): warning C4150: deletion of pointer to incomplete type 'Player'; no destructor called (ExperienceCommand.cpp)
+                 e:\project lce\minecraft.world\ItemInstance.h(9) : see declaration of 'Player'
+                 D:\Visual Studio 2012\VC\include\memory(160) : while compiling class template member function 'void std::_Ref_count<_Ty>::_Destroy(void)'
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(711) : see reference to class template instantiation 'std::_Ref_count<_Ty>' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+         ExperienceOrb.cpp
+         ExplodePacket.cpp
+         Explosion.cpp
+         ExtremeHillsBiome.cpp
+         EyeOfEnderSignal.cpp
+         Facing.cpp
+         FallingTile.cpp
+     1>EyeOfEnderSignal.cpp(61): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         FarmTile.cpp
+         FastNoise.cpp
+         Feature.cpp
+         FenceGateTile.cpp
+         FenceTile.cpp
+         File.cpp
+         FileHeader.cpp
+     1>FileHeader.cpp(661): warning C4101: 'platEndian' : unreferenced local variable
+         FileInputStream.cpp
+         FileOutputStream.cpp
+         FireAspectEnchantment.cpp
+         FireChargeItem.cpp
+         FireTile.cpp
+         Fireball.cpp
+         FishingHook.cpp
+         FishingRodItem.cpp
+         FixedBiomeSource.cpp
+     1>FishingHook.cpp(368): warning C4305: '*=' : truncation from 'double' to 'float'
+     1>FixedBiomeSource.cpp(29): warning C4018: '<' : signed/unsigned mismatch
+     1>FixedBiomeSource.cpp(55): warning C4018: '<' : signed/unsigned mismatch
+     1>FixedBiomeSource.cpp(77): warning C4018: '<' : signed/unsigned mismatch
+         FlatLayer.cpp
+         FlatLevelSource.cpp
+         FleeSunGoal.cpp
+         FlintAndSteelItem.cpp
+         FlippedIcon.cpp
+         FloatBuffer.cpp
+         FloatGoal.cpp
+         FlowerFeature.cpp
+         FlowerPotTile.cpp
+         FlyingMob.cpp
+         FoliageColor.cpp
+         FollowOwnerGoal.cpp
+         FollowParentGoal.cpp
+         FoodConstants.cpp
+         FoodData.cpp
+     1>FollowOwnerGoal.cpp(56): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+         FoodItem.cpp
+         FoodRecipies.cpp
+         ForestBiome.cpp
+         FurnaceMenu.cpp
+         FurnaceRecipes.cpp
+         FurnaceResultSlot.cpp
+         FurnaceTile.cpp
+         FurnaceTileEntity.cpp
+         FuzzyZoomLayer.cpp
+     1>FurnaceResultSlot.cpp(64): warning C4244: 'initializing' : conversion from 'float' to 'int', possible loss of data
+         GameCommandPacket.cpp
+         GameEventPacket.cpp
+         GameModeCommand.cpp
+         GeneralStat.cpp
+     1>D:\Visual Studio 2012\VC\include\memory(713): warning C4150: deletion of pointer to incomplete type 'Player'; no destructor called (GameModeCommand.cpp)
+                 e:\project lce\minecraft.world\ItemInstance.h(9) : see declaration of 'Player'
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(499) : while compiling class template member function 'std::shared_ptr<_Ty>::shared_ptr(std::nullptr_t)'
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 GameModeCommand.cpp(45) : see reference to function template instantiation 'std::shared_ptr<_Ty>::shared_ptr(std::nullptr_t)' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 e:\project lce\minecraft.client\common\gamerules\GameRuleDefinition.h(57) : see reference to class template instantiation 'std::shared_ptr<_Ty>' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+     1>D:\Visual Studio 2012\VC\include\memory(161): warning C4150: deletion of pointer to incomplete type 'Player'; no destructor called (GameModeCommand.cpp)
+                 e:\project lce\minecraft.world\ItemInstance.h(9) : see declaration of 'Player'
+                 D:\Visual Studio 2012\VC\include\memory(160) : while compiling class template member function 'void std::_Ref_count<_Ty>::_Destroy(void)'
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(711) : see reference to class template instantiation 'std::_Ref_count<_Ty>' being compiled
+                 with
+                 [
+                     _Ty=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+                 D:\Visual Studio 2012\VC\include\memory(501) : see reference to function template instantiation 'void std::shared_ptr<_Ty>::_Resetp<_Ty>(_Ux *)' being compiled
+                 with
+                 [
+                     _Ty=Player,
+                     _Ux=Player
+                 ]
+         GenericStats.cpp
+         GetInfoPacket.cpp
+         Ghast.cpp
+         Giant.cpp
+         GiveItemCommand.cpp
+         GlassTile.cpp
+         GlobalEntity.cpp
+         Goal.cpp
+         GoalSelector.cpp
+         GoldenAppleItem.cpp
+         Golem.cpp
+         GrassColor.cpp
+         GrassTile.cpp
+         GravelTile.cpp
+         GroundBushFeature.cpp
+         GrowMushroomIslandLayer.cpp
+         HalfSlabTile.cpp
+         HalfTransparentTile.cpp
+         HangingEntity.cpp
+         HangingEntityItem.cpp
+         Hasher.cpp
+         HatchetItem.cpp
+         HeavyTile.cpp
+         HellBiome.cpp
+         HellDimension.cpp
+         HellFireFeature.cpp
+         HellFlatLevelSource.cpp
+         HellPortalFeature.cpp
+     1>HellDimension.cpp(88): warning C4244: 'return' : conversion from 'float' to 'int', possible loss of data
+         HellRandomLevelSource.cpp
+     1>HellFlatLevelSource.cpp(11): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+         HellSandTile.cpp
+         HellSpringFeature.cpp
+         HellStoneTile.cpp
+         HitResult.cpp
+         HoeItem.cpp
+         HouseFeature.cpp
+     1>HellRandomLevelSource.cpp(14): warning C4244: '=' : conversion from 'float' to 'int', possible loss of data
+         HugeMushroomFeature.cpp
+         HugeMushroomTile.cpp
+         HurtByTargetGoal.cpp
+         I18n.cpp
+         IceBiome.cpp
+         IceTile.cpp
+         ImprovedNoise.cpp
+         IndirectEntityDamageSource.cpp
+         InputStream.cpp
+         InputStreamReader.cpp
+         InstantenousMobEffect.cpp
+         IntBuffer.cpp
+     1>D:\Visual Studio 2012\VC\include\xutility(2176): warning C4996: 'std::_Copy_impl': Function call with parameters that may be unsafe - this call relies on the caller to check that the passed values are correct. To disable this warning, use -D_SCL_SECURE_NO_WARNINGS. See documentation on how to use Visual C++ 'Checked Iterators' (IntBuffer.cpp)
+                 D:\Visual Studio 2012\VC\include\xutility(2157) : see declaration of 'std::_Copy_impl'
+                 IntBuffer.cpp(81) : see reference to function template instantiation '_OutIt std::copy<T*,int*>(_InIt,_InIt,_OutIt)' being compiled
+                 with
+                 [
+                     _OutIt=int *,
+                     T=int,
+                     _InIt=int *
+                 ]
+         IntCache.cpp
+         InteractGoal.cpp
+         InteractPacket.cpp
+         Inventory.cpp
+         InventoryMenu.cpp
+         IslandLayer.cpp
+         Item.cpp
+     1>Inventory.cpp(79): warning C4018: '<' : signed/unsigned mismatch
+     1>Inventory.cpp(411): warning C4018: '>=' : signed/unsigned mismatch
+     1>Inventory.cpp(723): warning C4018: '<' : signed/unsigned mismatch
+     1>Inventory.cpp(727): warning C4018: '<' : signed/unsigned mismatch
+         ItemEntity.cpp
+         ItemFrame.cpp
+         ItemInstance.cpp
+         ItemStat.cpp
+         JavaMath.cpp
+         JumpControl.cpp
+         JungleBiome.cpp
+         KeepAlivePacket.cpp
+         KickPlayerPacket.cpp
+         KillCommand.cpp
+         KnockbackEnchantment.cpp
+         LadderTile.cpp
+         LakeFeature.cpp
+         Language.cpp
+         LargeCaveFeature.cpp
+         LargeFeature.cpp
+         LargeHellCaveFeature.cpp
+         LavaSlime.cpp
+         Layer.cpp
+         LeafTile.cpp
+         LeafTileItem.cpp
+         LeapAtTargetGoal.cpp
+         Level.cpp
+     1>LeapAtTargetGoal.cpp(36): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         LevelChunk.cpp
+         LevelConflictException.cpp
+         LevelData.cpp
+         LevelEventPacket.cpp
+         LevelSettings.cpp
+         LevelSoundPacket.cpp
+         LevelStorage.cpp
+         LevelStorageProfilerDecorator.cpp
+     1>Level.cpp(3132): warning C4305: '+=' : truncation from 'double' to 'float'
+     1>Level.cpp(3136): warning C4305: '-=' : truncation from 'double' to 'float'
+     1>Level.cpp(3144): warning C4305: '+=' : truncation from 'double' to 'float'
+     1>Level.cpp(3148): warning C4305: '-=' : truncation from 'double' to 'float'
+     1>Level.cpp(3909): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>Level.cpp(4296): warning C4018: '<' : signed/unsigned mismatch
+     1>Level.cpp(4358): warning C4244: 'argument' : conversion from '__int64' to 'int', possible loss of data
+         LevelSummary.cpp
+         LevelType.cpp
+         LeverTile.cpp
+         LightGemFeature.cpp
+         LightGemTile.cpp
+         LightningBolt.cpp
+         LiquidTile.cpp
+         LiquidTileDynamic.cpp
+         LiquidTileStatic.cpp
+         LockedChestTile.cpp
+         LoginPacket.cpp
+         LookAtPlayerGoal.cpp
+         LookAtTradingPlayerGoal.cpp
+         LookControl.cpp
+         LootBonusEnchantment.cpp
+         MakeLoveGoal.cpp
+         MapItem.cpp
+         MapItemSavedData.cpp
+     1>LookAtPlayerGoal.cpp(55): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+         Material.cpp
+         MaterialColor.cpp
+         McRegionChunkStorage.cpp
+         McRegionLevelStorage.cpp
+     1>MapItemSavedData.cpp(287): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>MapItemSavedData.cpp(288): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>MapItemSavedData.cpp(292): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>MapItemSavedData.cpp(293): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+         McRegionLevelStorageSource.cpp
+         MegaTreeFeature.cpp
+         MeleeAttackGoal.cpp
+     1>MapItem.cpp(74): warning C4244: '=' : conversion from '__int64' to 'int', possible loss of data
+     1>MapItem.cpp(75): warning C4244: '=' : conversion from '__int64' to 'int', possible loss of data
+         MelonTile.cpp
+         MenuBackup.cpp
+     1>MeleeAttackGoal.cpp(39): warning C4150: deletion of pointer to incomplete type 'Path'; no destructor called
+                 e:\project lce\minecraft.world\PathfinderMob.h(6) : see declaration of 'Path'
+     1>MeleeAttackGoal.cpp(49): warning C4150: deletion of pointer to incomplete type 'Path'; no destructor called
+                 e:\project lce\minecraft.world\PathfinderMob.h(6) : see declaration of 'Path'
+         MerchantContainer.cpp
+         MerchantMenu.cpp
+         MerchantRecipe.cpp
+         MerchantRecipeList.cpp
+         MerchantResultSlot.cpp
+         MetalTile.cpp
+         MilkBucketItem.cpp
+         MineShaftFeature.cpp
+         MineShaftPieces.cpp
+         MineShaftStart.cpp
+         Minecart.cpp
+         MinecartItem.cpp
+         Minecraft.World.cpp
+         Mob.cpp
+         MobCategory.cpp
+         MobEffect.cpp
+         MobEffectInstance.cpp
+         MobSpawner.cpp
+         MobSpawnerTile.cpp
+         MobSpawnerTileEntity.cpp
+     1>Mob.cpp(279): warning C4244: '=' : conversion from 'int' to 'float', possible loss of data
+     1>Mob.cpp(548): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         MockedLevelStorage.cpp
+     1>Mob.cpp(1148): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1165): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1166): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1167): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1168): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1169): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>Mob.cpp(1170): warning C4244: '=' : conversion from 'double' to 'float', possible loss of data
+     1>MobSpawner.cpp(334): warning C4018: '>=' : signed/unsigned mismatch
+     1>MobSpawner.cpp(336): warning C4018: '>=' : signed/unsigned mismatch
+         Monster.cpp
+         MonsterPlacerItem.cpp
+         MonsterRoomFeature.cpp
+         MoveControl.cpp
+     1>MoveControl.cpp(47): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>MoveControl.cpp(57): warning C4244: 'argument' : conversion from 'const int' to 'float', possible loss of data
+         MoveEntityPacket.cpp
+         MoveEntityPacketSmall.cpp
+         MoveIndoorsGoal.cpp
+         MovePlayerPacket.cpp
+         MoveThroughVillageGoal.cpp
+         MoveTowardsRestrictionGoal.cpp
+         MoveTowardsTargetGoal.cpp
+         Mth.cpp
+         MultiTextureTileItem.cpp
+         Mushroom.cpp
+         MushroomCow.cpp
+         MushroomIslandBiome.cpp
+         MusicTile.cpp
+         MusicTileEntity.cpp
+         MycelTile.cpp
+         NbtIo.cpp
+         NearestAttackableTargetGoal.cpp
+         NetherBridgeFeature.cpp
+         NetherBridgePieces.cpp
+         NetherSphere.cpp
+         NetherStalkTile.cpp
+         Node.cpp
+     1>Node.cpp(46): warning C4244: 'initializing' : conversion from 'const int' to 'float', possible loss of data
+     1>Node.cpp(47): warning C4244: 'initializing' : conversion from 'const int' to 'float', possible loss of data
+     1>Node.cpp(48): warning C4244: 'initializing' : conversion from 'const int' to 'float', possible loss of data
+         NonTameRandomTargetGoal.cpp
+         NotGateTile.cpp
+         Npc.cpp
+         ObsidianTile.cpp
+         OcelotSitOnTileGoal.cpp
+         OfferFlowerGoal.cpp
+         OldChunkStorage.cpp
+         OpenDoorGoal.cpp
+         OreFeature.cpp
+         OreRecipies.cpp
+         OreTile.cpp
+     1>OreFeature.cpp(44): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>OreFeature.cpp(45): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>OreFeature.cpp(46): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>OldChunkStorage.cpp(434): warning C4244: 'initializing' : conversion from '__int64' to 'int', possible loss of data
+         OwnerHurtByTargetGoal.cpp
+         OwnerHurtTargetGoal.cpp
+         OxygenEnchantment.cpp
+         Ozelot.cpp
+         OzelotAttackGoal.cpp
+         Packet.cpp
+         PacketListener.cpp
+         Painting.cpp
+     1>Packet.cpp(510): warning C4244: 'initializing' : conversion from '__int64' to 'float', possible loss of data
+         PanicGoal.cpp
+         Path.cpp
+         PathFinder.cpp
+     1>Path.cpp(10): warning C4018: '<' : signed/unsigned mismatch
+     1>Path.cpp(99): warning C4018: '<' : signed/unsigned mismatch
+         PathNavigation.cpp
+         PathfinderMob.cpp
+         PerformanceTimer.cpp
+         PerlinNoise.cpp
+         PerlinSimplexNoise.cpp
+         PickaxeItem.cpp
+         Pig.cpp
+         PigZombie.cpp
+         PineFeature.cpp
+         PistonBaseTile.cpp
+         PistonExtensionTile.cpp
+         PistonMovingPiece.cpp
+         PistonPieceEntity.cpp
+         PistonTileItem.cpp
+         PlainsBiome.cpp
+         PlayGoal.cpp
+         Player.cpp
+         PlayerAbilitiesPacket.cpp
+         PlayerActionPacket.cpp
+         PlayerCommandPacket.cpp
+         PlayerEnderChestContainer.cpp
+         PlayerInfoPacket.cpp
+     1>PlayerEnderChestContainer.cpp(17): warning C4018: '<' : signed/unsigned mismatch
+     1>PlayerEnderChestContainer.cpp(25): warning C4018: '<' : signed/unsigned mismatch
+     1>PlayerEnderChestContainer.cpp(32): warning C4018: '<' : signed/unsigned mismatch
+     1>PlayerInfoPacket.cpp(32): warning C4244: '=' : conversion from 'DWORD' to 'short', possible loss of data
+     1>PlayerInfoPacket.cpp(47): warning C4244: 'argument' : conversion from 'short' to 'byte', possible loss of data
+         PlayerInputPacket.cpp
+         PortalForcer.cpp
+         PortalTile.cpp
+         Pos.cpp
+     1>Pos.cpp(247): warning C4244: 'return' : conversion from 'int' to 'float', possible loss of data
+         PotatoTile.cpp
+     1>Player.cpp(1454): warning C4018: '<' : signed/unsigned mismatch
+     1>Player.cpp(2164): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+         PotionBrewing.cpp
+     1>PotionBrewing.cpp(353): warning C4244: 'initializing' : conversion from 'const wchar_t' to 'char', possible loss of data
+     1>PotionBrewing.cpp(758): warning C4244: 'initializing' : conversion from 'const wchar_t' to 'char', possible loss of data
+         PotionItem.cpp
+         PreLoginPacket.cpp
+         PressurePlateTile.cpp
+         PrimedTnt.cpp
+         ProtectionEnchantment.cpp
+         PumpkinFeature.cpp
+         PumpkinTile.cpp
+         QuartzBlockTile.cpp
+         RailTile.cpp
+         RainforestBiome.cpp
+         Random.cpp
+         RandomLevelSource.cpp
+         RandomLookAroundGoal.cpp
+         RandomPos.cpp
+     1>RandomLookAroundGoal.cpp(36): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+         RandomScatteredLargeFeature.cpp
+         RandomStrollGoal.cpp
+         Rarity.cpp
+         ReadOnlyChunkCache.cpp
+         Recipes.cpp
+         RecordPlayerTile.cpp
+         RecordingItem.cpp
+     1>Recipes.cpp(1154): warning C4018: '<' : signed/unsigned mismatch
+         RedStoneDustTile.cpp
+         RedStoneItem.cpp
+         RedStoneOreTile.cpp
+         RedlightTile.cpp
+     1>RedStoneDustTile.cpp(356): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+     1>RedStoneDustTile.cpp(357): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+     1>RedStoneDustTile.cpp(358): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+         ReedTile.cpp
+         ReedsFeature.cpp
+         Region.cpp
+         RegionFile.cpp
+         RegionFileCache.cpp
+         RegionHillsLayer.cpp
+         RemoveEntitiesPacket.cpp
+         RemoveMobEffectPacket.cpp
+         RepairContainer.cpp
+         RepairMenu.cpp
+         RepairResultSlot.cpp
+         RespawnPacket.cpp
+         RestrictOpenDoorGoal.cpp
+     1>RepairMenu.cpp(99): warning C4267: '+=' : conversion from 'size_t' to 'int', possible loss of data
+         RestrictSunGoal.cpp
+     1>RepairMenu.cpp(327): warning C4018: '<' : signed/unsigned mismatch
+         ResultContainer.cpp
+         ResultSlot.cpp
+         RiverInitLayer.cpp
+         RiverLayer.cpp
+         RiverMixerLayer.cpp
+         Rotate.cpp
+         RotateHeadPacket.cpp
+         SaddleItem.cpp
+         SandFeature.cpp
+         SandStoneTile.cpp
+         Sapling.cpp
+         SaplingTileItem.cpp
+         SavedData.cpp
+         SavedDataStorage.cpp
+         Scale.cpp
+         ScatteredFeaturePieces.cpp
+         SeedFoodItem.cpp
+         SeedItem.cpp
+         Sensing.cpp
+         ServerSettingsChangedPacket.cpp
+         SetCarriedItemPacket.cpp
+         SetCreativeModeSlotPacket.cpp
+         SetEntityDataPacket.cpp
+         SetEntityMotionPacket.cpp
+         SetEquippedItemPacket.cpp
+         SetExperiencePacket.cpp
+         SetHealthPacket.cpp
+         SetRidingPacket.cpp
+         SetSpawnPositionPacket.cpp
+         SetTimePacket.cpp
+         ShapedRecipy.cpp
+         ShapelessRecipy.cpp
+         SharedConstants.cpp
+         ShearsItem.cpp
+         Sheep.cpp
+     1>ShapedRecipy.cpp(89): warning C4018: '<' : signed/unsigned mismatch
+         ShoreLayer.cpp
+         ShovelItem.cpp
+         SignItem.cpp
+         SignTile.cpp
+         SignTileEntity.cpp
+         SignUpdatePacket.cpp
+         Silverfish.cpp
+         SimpleContainer.cpp
+         SimplexNoise.cpp
+         SitGoal.cpp
+         Skeleton.cpp
+         SkullItem.cpp
+         SkullTile.cpp
+         SkullTileEntity.cpp
+         Slime.cpp
+         Slot.cpp
+         SmallFireball.cpp
+         SmoothFloat.cpp
+         SmoothLayer.cpp
+         SmoothStoneBrickTile.cpp
+         SmoothStoneBrickTileItem.cpp
+         SmoothZoomLayer.cpp
+         SnowMan.cpp
+         SnowTile.cpp
+         Snowball.cpp
+         SnowballItem.cpp
+         Socket.cpp
+     1>Socket.cpp(510): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>Socket.cpp(526): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+         SparseDataStorage.cpp
+         SparseLightStorage.cpp
+         Spider.cpp
+         SpikeFeature.cpp
+         Sponge.cpp
+         SpringFeature.cpp
+         SpringTile.cpp
+         SpruceFeature.cpp
+         Squid.cpp
+         StairTile.cpp
+         Stat.cpp
+         Stats.cpp
+         StemTile.cpp
+         StoneMonsterTile.cpp
+         StoneMonsterTileItem.cpp
+     1>StemTile.cpp(129): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+     1>StemTile.cpp(130): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+     1>StemTile.cpp(131): warning C4244: 'initializing' : conversion from 'float' to 'byte', possible loss of data
+         StoneSlabTile.cpp
+         StoneSlabTileItem.cpp
+         StoneTile.cpp
+         StringHelpers.cpp
+         StrongholdFeature.cpp
+         StrongholdPieces.cpp
+         StructureFeature.cpp
+         StructurePiece.cpp
+         StructureRecipies.cpp
+         StructureStart.cpp
+         SwampBiome.cpp
+         SwampRiversLayer.cpp
+         SwampTreeFeature.cpp
+         SwellGoal.cpp
+         SynchedEntityData.cpp
+         Synth.cpp
+         Tag.cpp
+         TaigaBiome.cpp
+         TakeFlowerGoal.cpp
+         TakeItemEntityPacket.cpp
+         TallGrass.cpp
+         TallGrassFeature.cpp
+         TamableAnimal.cpp
+         TargetGoal.cpp
+         TeleportEntityPacket.cpp
+         TemperatureLayer.cpp
+         TemperatureMixerLayer.cpp
+         TemptGoal.cpp
+         TextureAndGeometryChangePacket.cpp
+         TextureAndGeometryPacket.cpp
+         TextureChangePacket.cpp
+         TexturePacket.cpp
+         TheEndBiome.cpp
+         TheEndBiomeDecorator.cpp
+     1>TemptGoal.cpp(83): warning C4244: 'argument' : conversion from 'int' to 'float', possible loss of data
+         TheEndDimension.cpp
+         TheEndLevelRandomLevelSource.cpp
+         TheEndPortal.cpp
+         TheEndPortalFrameTile.cpp
+         TheEndPortalTileEntity.cpp
+         ThinFenceTile.cpp
+         ThornsEnchantment.cpp
+         ThreadName.cpp
+         Throwable.cpp
+         ThrownEgg.cpp
+         ThrownEnderpearl.cpp
+         ThrownExpBottle.cpp
+     1>Throwable.cpp(89): warning C4244: 'initializing' : conversion from 'double' to 'float', possible loss of data
+         ThrownPotion.cpp
+         TickNextTickData.cpp
+         Tile.cpp
+         TileDestructionPacket.cpp
+         TileEntity.cpp
+     1>Tile.cpp(1232): warning C4018: '<' : signed/unsigned mismatch
+         TileEntityDataPacket.cpp
+         TileEventData.cpp
+         TileEventPacket.cpp
+         TileItem.cpp
+         TilePlanterItem.cpp
+         TilePos.cpp
+         TileUpdatePacket.cpp
+         TimeCommand.cpp
+         TntTile.cpp
+         ToggleDownfallCommand.cpp
+         ToolRecipies.cpp
+         TopSnowTile.cpp
+         TorchTile.cpp
+     1>TimeCommand.cpp(57): warning C4018: '<' : signed/unsigned mismatch
+     1>TimeCommand.cpp(65): warning C4018: '<' : signed/unsigned mismatch
+         TradeItemPacket.cpp
+         TradeWithPlayerGoal.cpp
+         TransparentTile.cpp
+         TrapDoorTile.cpp
+         TrapMenu.cpp
+         TreeFeature.cpp
+         TreeTile.cpp
+         TreeTileItem.cpp
+         TripWireSourceTile.cpp
+         TripWireTile.cpp
+         UntouchingEnchantment.cpp
+         UpdateGameRuleProgressPacket.cpp
+         UpdateMobEffectPacket.cpp
+         UpdateProgressPacket.cpp
+         UseItemPacket.cpp
+         Vec3.cpp
+         Village.cpp
+         VillageFeature.cpp
+         VillagePieces.cpp
+         VillageSiege.cpp
+     1>Village.cpp(127): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
+     1>Village.cpp(134): warning C4267: '=' : conversion from 'size_t' to 'int', possible loss of data
+     1>Village.cpp(156): warning C4267: 'return' : conversion from 'size_t' to 'int', possible loss of data
+     1>Village.cpp(364): warning C4267: 'initializing' : conversion from 'size_t' to 'int', possible loss of data
+     1>VillageSiege.cpp(95): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
+         Villager.cpp
+         VillagerGolem.cpp
+         Villages.cpp
+     1>Villager.cpp(494): warning C4267: 'argument' : conversion from 'size_t' to 'int', possible loss of data
+         VineTile.cpp
+     1>Villages.cpp(100): warning C4244: 'initializing' : conversion from 'int' to 'float', possible loss of data
+     1>VillagerGolem.cpp(78): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+         VinesFeature.cpp
+         VoronoiZoom.cpp
+         WallTile.cpp
+         WaterAnimal.cpp
+         WaterColor.cpp
+         WaterLevelChunk.cpp
+         WaterLilyTile.cpp
+         WaterLilyTileItem.cpp
+         WaterWorkerEnchantment.cpp
+         WaterlilyFeature.cpp
+         WeaponItem.cpp
+         WeaponRecipies.cpp
+         WebTile.cpp
+         WeighedRandom.cpp
+         WeighedTreasure.cpp
+         Wolf.cpp
+         WoodSlabTile.cpp
+         WoodTile.cpp
+     1>WeighedTreasure.cpp(78): warning C4018: '<' : signed/unsigned mismatch
+         WoolCarpetTile.cpp
+         WorkbenchTile.cpp
+         XZPacket.cpp
+         Zombie.cpp
+         ZoomLayer.cpp
+         compression.cpp
+         system.cpp
+     1>D:\Visual Studio 2012\VC\include\xutility(2176): warning C4996: 'std::_Copy_impl': Function call with parameters that may be unsafe - this call relies on the caller to check that the passed values are correct. To disable this warning, use -D_SCL_SECURE_NO_WARNINGS. See documentation on how to use Visual C++ 'Checked Iterators' (system.cpp)
+                 D:\Visual Studio 2012\VC\include\xutility(2157) : see declaration of 'std::_Copy_impl'
+                 system.cpp(13) : see reference to function template instantiation '_OutIt std::copy<T*,T*>(_InIt,_InIt,_OutIt)' being compiled
+                 with
+                 [
+                     _OutIt=Node **,
+                     T=Node *,
+                     _InIt=Node **
+                 ]
+                 system.cpp(16) : see reference to function template instantiation 'void System::arraycopy<Node*>(arrayWithLength<T>,unsigned int,arrayWithLength<T> *,unsigned int,unsigned int)' being compiled
+                 with
+                 [
+                     T=Node *
+                 ]
+                 D:\Visual Studio 2012\VC\include\xutility(2157) : see declaration of 'std::_Copy_impl'
+       Lib:
+         D:\Visual Studio 2012\VC\bin\x86_amd64\Lib.exe /OUT:"E:\Project LCE\Minecraft.World\\x64_Debug\Minecraft.World.lib" /NOLOGO /MACHINE:X64 x64_Debug\AABB.obj
+         x64_Debug\Abilities.obj
+         x64_Debug\AbstractContainerMenu.obj
+         x64_Debug\Achievement.obj
+         x64_Debug\Achievements.obj
+         x64_Debug\AddEntityPacket.obj
+         x64_Debug\AddExperienceOrbPacket.obj
+         x64_Debug\AddGlobalEntityPacket.obj
+         x64_Debug\AddIslandLayer.obj
+         x64_Debug\AddMobPacket.obj
+         x64_Debug\AddMushroomIslandLayer.obj
+         x64_Debug\AddPaintingPacket.obj
+         x64_Debug\AddPlayerPacket.obj
+         x64_Debug\AddSnowLayer.obj
+         x64_Debug\AgableMob.obj
+         x64_Debug\AirTile.obj
+         x64_Debug\Animal.obj
+         x64_Debug\AnimatePacket.obj
+         x64_Debug\AnvilTile.obj
+         x64_Debug\AnvilTileItem.obj
+         x64_Debug\ArmorDyeRecipe.obj
+         x64_Debug\ArmorItem.obj
+         x64_Debug\ArmorRecipes.obj
+         x64_Debug\ArmorSlot.obj
+         x64_Debug\Arrow.obj
+         x64_Debug\ArrowAttackGoal.obj
+         x64_Debug\ArrowDamageEnchantment.obj
+         x64_Debug\ArrowFireEnchantment.obj
+         x64_Debug\ArrowInfiniteEnchantment.obj
+         x64_Debug\ArrowKnockbackEnchantment.obj
+         x64_Debug\AuxDataTileItem.obj
+         x64_Debug\AvoidPlayerGoal.obj
+         x64_Debug\AwardStatPacket.obj
+         x64_Debug\BasicTree.obj
+         x64_Debug\BasicTypeContainers.obj
+         x64_Debug\BeachBiome.obj
+         x64_Debug\BedItem.obj
+         x64_Debug\BedTile.obj
+         x64_Debug\BegGoal.obj
+         x64_Debug\BinaryHeap.obj
+         x64_Debug\Biome.obj
+         x64_Debug\BiomeCache.obj
+         x64_Debug\BiomeDecorator.obj
+         x64_Debug\BiomeInitLayer.obj
+         x64_Debug\BiomeOverrideLayer.obj
+         x64_Debug\BiomeSource.obj
+         x64_Debug\BirchFeature.obj
+         x64_Debug\Blaze.obj
+         x64_Debug\BlockDestructionProgress.obj
+         x64_Debug\BlockGenMethods.obj
+         x64_Debug\BlockRegionUpdatePacket.obj
+         x64_Debug\BlockReplacements.obj
+         x64_Debug\Boat.obj
+         x64_Debug\BoatItem.obj
+         x64_Debug\BodyControl.obj
+         x64_Debug\BonusChestFeature.obj
+         x64_Debug\BookItem.obj
+         x64_Debug\BookshelfTile.obj
+         x64_Debug\BossMob.obj
+         x64_Debug\BossMobPart.obj
+         x64_Debug\BottleItem.obj
+         x64_Debug\BoundingBox.obj
+         x64_Debug\BowItem.obj
+         x64_Debug\BowlFoodItem.obj
+         x64_Debug\BreakDoorGoal.obj
+         x64_Debug\BreedGoal.obj
+         x64_Debug\BrewingStandMenu.obj
+         x64_Debug\BrewingStandTile.obj
+         x64_Debug\BrewingStandTileEntity.obj
+         x64_Debug\BucketItem.obj
+         x64_Debug\Buffer.obj
+         x64_Debug\BufferedOutputStream.obj
+         x64_Debug\BufferedReader.obj
+         x64_Debug\Bush.obj
+         x64_Debug\ButtonTile.obj
+         x64_Debug\ByteArrayInputStream.obj
+         x64_Debug\ByteArrayOutputStream.obj
+         x64_Debug\ByteBuffer.obj
+         x64_Debug\CactusFeature.obj
+         x64_Debug\CactusTile.obj
+         x64_Debug\CakeTile.obj
+         x64_Debug\CanyonFeature.obj
+         x64_Debug\CarrotOnAStickItem.obj
+         x64_Debug\CarrotTile.obj
+         x64_Debug\CauldronTile.obj
+         x64_Debug\CaveFeature.obj
+         x64_Debug\CaveSpider.obj
+         x64_Debug\ChatPacket.obj
+         x64_Debug\ChestTile.obj
+         x64_Debug\ChestTileEntity.obj
+         x64_Debug\Chicken.obj
+         x64_Debug\ChunkPos.obj
+         x64_Debug\ChunkStorageProfileDecorator.obj
+         x64_Debug\ChunkTilesUpdatePacket.obj
+         x64_Debug\ChunkVisibilityAreaPacket.obj
+         x64_Debug\ChunkVisibilityPacket.obj
+         x64_Debug\Class.obj
+         x64_Debug\ClayFeature.obj
+         x64_Debug\ClayTile.obj
+         x64_Debug\ClientCommandPacket.obj
+         x64_Debug\ClientSideMerchant.obj
+         x64_Debug\ClockItem.obj
+         x64_Debug\ClothDyeRecipes.obj
+         x64_Debug\ClothTile.obj
+         x64_Debug\ClothTileItem.obj
+         x64_Debug\CoalItem.obj
+         x64_Debug\CocoaTile.obj
+         x64_Debug\Color.obj
+         x64_Debug\ColoredTileItem.obj
+         x64_Debug\Command.obj
+         x64_Debug\CommandDispatcher.obj
+         x64_Debug\CommonStats.obj
+         x64_Debug\CompassItem.obj
+         x64_Debug\ComplexItem.obj
+         x64_Debug\ComplexItemDataPacket.obj
+         x64_Debug\CompoundContainer.obj
+         x64_Debug\CompressedTileStorage.obj
+         x64_Debug\compression.obj
+         x64_Debug\Connection.obj
+         x64_Debug\ConsoleSaveFileConverter.obj
+         x64_Debug\ConsoleSaveFileOriginal.obj
+         x64_Debug\Container.obj
+         x64_Debug\ContainerAckPacket.obj
+         x64_Debug\ContainerButtonClickPacket.obj
+         x64_Debug\ContainerClickPacket.obj
+         x64_Debug\ContainerClosePacket.obj
+         x64_Debug\ContainerOpenPacket.obj
+         x64_Debug\ContainerSetContentPacket.obj
+         x64_Debug\ContainerSetDataPacket.obj
+         x64_Debug\ContainerSetSlotPacket.obj
+         x64_Debug\ControlledByPlayerGoal.obj
+         x64_Debug\CoralTile.obj
+         x64_Debug\Cow.obj
+         x64_Debug\CraftingContainer.obj
+         x64_Debug\CraftingMenu.obj
+         x64_Debug\DefaultGameModeCommand.obj
+         x64_Debug\EnchantItemCommand.obj
+         x64_Debug\ExperienceCommand.obj
+         x64_Debug\GameCommandPacket.obj
+         x64_Debug\GameModeCommand.obj
+         x64_Debug\GenericStats.obj
+         x64_Debug\GiveItemCommand.obj
+         x64_Debug\KillCommand.obj
+         x64_Debug\PerformanceTimer.obj
+         x64_Debug\TimeCommand.obj
+         x64_Debug\ToggleDownfallCommand.obj
+         x64_Debug\TradeItemPacket.obj
+         x64_Debug\CraftItemPacket.obj
+         x64_Debug\Creature.obj
+         x64_Debug\Creeper.obj
+         x64_Debug\CropTile.obj
+         x64_Debug\CustomLevelSource.obj
+         x64_Debug\CustomPayloadPacket.obj
+         x64_Debug\DamageEnchantment.obj
+         x64_Debug\DamageSource.obj
+         x64_Debug\DataInputStream.obj
+         x64_Debug\DataLayer.obj
+         x64_Debug\DataOutputStream.obj
+         x64_Debug\DeadBushFeature.obj
+         x64_Debug\DeadBushTile.obj
+         x64_Debug\DebugOptionsPacket.obj
+         x64_Debug\DefendVillageTargetGoal.obj
+         x64_Debug\DelayedRelease.obj
+         x64_Debug\DerivedLevelData.obj
+         x64_Debug\DesertBiome.obj
+         x64_Debug\DesertWellFeature.obj
+         x64_Debug\DetectorRailTile.obj
+         x64_Debug\DigDurabilityEnchantment.obj
+         x64_Debug\DiggerItem.obj
+         x64_Debug\DiggingEnchantment.obj
+         x64_Debug\Dimension.obj
+         x64_Debug\DiodeTile.obj
+         x64_Debug\Direction.obj
+         x64_Debug\DirectionalTile.obj
+         x64_Debug\DirectoryLevelStorage.obj
+         x64_Debug\DirectoryLevelStorageSource.obj
+         x64_Debug\DirtTile.obj
+         x64_Debug\DisconnectPacket.obj
+         x64_Debug\DispenserTile.obj
+         x64_Debug\DispenserTileEntity.obj
+         x64_Debug\DoorInfo.obj
+         x64_Debug\DoorInteractGoal.obj
+         x64_Debug\DragonFireball.obj
+         x64_Debug\EatTileGoal.obj
+         x64_Debug\EggTile.obj
+         x64_Debug\EnchantedBookItem.obj
+         x64_Debug\Enchantment.obj
+         x64_Debug\EnchantmentCategory.obj
+         x64_Debug\EnchantmentContainer.obj
+         x64_Debug\EnchantmentHelper.obj
+         x64_Debug\EnchantmentInstance.obj
+         x64_Debug\EnchantmentMenu.obj
+         x64_Debug\EnchantmentTableEntity.obj
+         x64_Debug\EnchantmentTableTile.obj
+         x64_Debug\EnderChestTile.obj
+         x64_Debug\EnderChestTileEntity.obj
+         x64_Debug\EnderEyeItem.obj
+         x64_Debug\EnderpearlItem.obj
+         x64_Debug\EndPodiumFeature.obj
+         x64_Debug\ExperienceItem.obj
+         x64_Debug\ExtremeHillsBiome.obj
+         x64_Debug\Feature.obj
+         x64_Debug\EnderCrystal.obj
+         x64_Debug\EnderDragon.obj
+         x64_Debug\EyeOfEnderSignal.obj
+         x64_Debug\FireAspectEnchantment.obj
+         x64_Debug\FireChargeItem.obj
+         x64_Debug\FleeSunGoal.obj
+         x64_Debug\FlippedIcon.obj
+         x64_Debug\FloatGoal.obj
+         x64_Debug\FlowerPotTile.obj
+         x64_Debug\FollowOwnerGoal.obj
+         x64_Debug\FollowParentGoal.obj
+         x64_Debug\Goal.obj
+         x64_Debug\GoalSelector.obj
+         x64_Debug\GoldenAppleItem.obj
+         x64_Debug\Golem.obj
+         x64_Debug\GroundBushFeature.obj
+         x64_Debug\GrowMushroomIslandLayer.obj
+         x64_Debug\HalfSlabTile.obj
+         x64_Debug\HangingEntity.obj
+         x64_Debug\HangingEntityItem.obj
+         x64_Debug\HellFlatLevelSource.obj
+         x64_Debug\HurtByTargetGoal.obj
+         x64_Debug\IceBiome.obj
+         x64_Debug\InteractGoal.obj
+         x64_Debug\ItemFrame.obj
+         x64_Debug\JumpControl.obj
+         x64_Debug\JungleBiome.obj
+         x64_Debug\KickPlayerPacket.obj
+         x64_Debug\KnockbackEnchantment.obj
+         x64_Debug\LavaSlime.obj
+         x64_Debug\LeapAtTargetGoal.obj
+         x64_Debug\LevelSoundPacket.obj
+         x64_Debug\LookAtPlayerGoal.obj
+         x64_Debug\LookAtTradingPlayerGoal.obj
+         x64_Debug\LookControl.obj
+         x64_Debug\LootBonusEnchantment.obj
+         x64_Debug\MakeLoveGoal.obj
+         x64_Debug\MegaTreeFeature.obj
+         x64_Debug\MeleeAttackGoal.obj
+         x64_Debug\MerchantContainer.obj
+         x64_Debug\MerchantMenu.obj
+         x64_Debug\MerchantRecipe.obj
+         x64_Debug\MerchantRecipeList.obj
+         x64_Debug\MerchantResultSlot.obj
+         x64_Debug\MilkBucketItem.obj
+         x64_Debug\MonsterPlacerItem.obj
+         x64_Debug\MoveControl.obj
+         x64_Debug\MoveIndoorsGoal.obj
+         x64_Debug\MoveThroughVillageGoal.obj
+         x64_Debug\MoveTowardsRestrictionGoal.obj
+         x64_Debug\MoveTowardsTargetGoal.obj
+         x64_Debug\MultiTextureTileItem.obj
+         x64_Debug\MushroomCow.obj
+         x64_Debug\MushroomIslandBiome.obj
+         x64_Debug\MycelTile.obj
+         x64_Debug\NearestAttackableTargetGoal.obj
+         x64_Debug\NetherBridgeFeature.obj
+         x64_Debug\NetherBridgePieces.obj
+         x64_Debug\NetherStalkTile.obj
+         x64_Debug\NonTameRandomTargetGoal.obj
+         x64_Debug\Npc.obj
+         x64_Debug\OcelotSitOnTileGoal.obj
+         x64_Debug\OfferFlowerGoal.obj
+         x64_Debug\OpenDoorGoal.obj
+         x64_Debug\OwnerHurtByTargetGoal.obj
+         x64_Debug\OwnerHurtTargetGoal.obj
+         x64_Debug\OxygenEnchantment.obj
+         x64_Debug\Ozelot.obj
+         x64_Debug\OzelotAttackGoal.obj
+         x64_Debug\PanicGoal.obj
+         x64_Debug\PathNavigation.obj
+         x64_Debug\PlayerAbilitiesPacket.obj
+         x64_Debug\PlayerEnderChestContainer.obj
+         x64_Debug\PlayGoal.obj
+         x64_Debug\PotatoTile.obj
+         x64_Debug\PotionBrewing.obj
+         x64_Debug\PotionItem.obj
+         x64_Debug\ProtectionEnchantment.obj
+         x64_Debug\QuartzBlockTile.obj
+         x64_Debug\RandomLookAroundGoal.obj
+         x64_Debug\RandomPos.obj
+         x64_Debug\RandomScatteredLargeFeature.obj
+         x64_Debug\RandomStrollGoal.obj
+         x64_Debug\Rarity.obj
+         x64_Debug\RedlightTile.obj
+         x64_Debug\RegionHillsLayer.obj
+         x64_Debug\RepairContainer.obj
+         x64_Debug\RepairMenu.obj
+         x64_Debug\RepairResultSlot.obj
+         x64_Debug\RestrictOpenDoorGoal.obj
+         x64_Debug\RestrictSunGoal.obj
+         x64_Debug\RotateHeadPacket.obj
+         x64_Debug\ScatteredFeaturePieces.obj
+         x64_Debug\SeedFoodItem.obj
+         x64_Debug\Sensing.obj
+         x64_Debug\SitGoal.obj
+         x64_Debug\SkullItem.obj
+         x64_Debug\SkullTile.obj
+         x64_Debug\SkullTileEntity.obj
+         x64_Debug\SparseDataStorage.obj
+         x64_Debug\SwampRiversLayer.obj
+         x64_Debug\SwellGoal.obj
+         x64_Debug\TakeFlowerGoal.obj
+         x64_Debug\TamableAnimal.obj
+         x64_Debug\TargetGoal.obj
+         x64_Debug\TemptGoal.obj
+         x64_Debug\ThornsEnchantment.obj
+         x64_Debug\TileDestructionPacket.obj
+         x64_Debug\TileEventData.obj
+         x64_Debug\TradeWithPlayerGoal.obj
+         x64_Debug\TripWireSourceTile.obj
+         x64_Debug\TripWireTile.obj
+         x64_Debug\Village.obj
+         x64_Debug\VillagerGolem.obj
+         x64_Debug\Villages.obj
+         x64_Debug\VillageSiege.obj
+         x64_Debug\VinesFeature.obj
+         x64_Debug\WallTile.obj
+         x64_Debug\WeighedTreasure.obj
+         x64_Debug\WoodSlabTile.obj
+         x64_Debug\C4JThread.obj
+         x64_Debug\WoodTile.obj
+         x64_Debug\WoolCarpetTile.obj
+         x64_Debug\XZPacket.obj
+         x64_Debug\ShoreLayer.obj
+         x64_Debug\SmoothStoneBrickTileItem.obj
+         x64_Debug\SparseLightStorage.obj
+         x64_Debug\SpikeFeature.obj
+         x64_Debug\NetherSphere.obj
+         x64_Debug\SmallFireball.obj
+         x64_Debug\SnowMan.obj
+         x64_Debug\StoneMonsterTileItem.obj
+         x64_Debug\TextureAndGeometryChangePacket.obj
+         x64_Debug\TextureAndGeometryPacket.obj
+         x64_Debug\TheEndBiome.obj
+         x64_Debug\TheEndBiomeDecorator.obj
+         x64_Debug\TheEndDimension.obj
+         x64_Debug\TheEndLevelRandomLevelSource.obj
+         x64_Debug\TheEndPortal.obj
+         x64_Debug\TheEndPortalFrameTile.obj
+         x64_Debug\TheEndPortalTileEntity.obj
+         x64_Debug\Throwable.obj
+         x64_Debug\ThrownEnderpearl.obj
+         x64_Debug\ThrownExpBottle.obj
+         x64_Debug\ThrownPotion.obj
+         x64_Debug\TileEntityDataPacket.obj
+         x64_Debug\UntouchingEnchantment.obj
+         x64_Debug\UpdateGameRuleProgressPacket.obj
+         x64_Debug\Distort.obj
+         x64_Debug\DoorItem.obj
+         x64_Debug\DoorTile.obj
+         x64_Debug\DownfallLayer.obj
+         x64_Debug\DownfallMixerLayer.obj
+         x64_Debug\DungeonFeature.obj
+         x64_Debug\DyePowderItem.obj
+         x64_Debug\EggItem.obj
+         x64_Debug\Emboss.obj
+         x64_Debug\EmptyLevelChunk.obj
+         x64_Debug\EnderMan.obj
+         x64_Debug\Enemy.obj
+         x64_Debug\Entity.obj
+         x64_Debug\EntityActionAtPositionPacket.obj
+         x64_Debug\EntityDamageSource.obj
+         x64_Debug\EntityEventPacket.obj
+         x64_Debug\EntityIO.obj
+         x64_Debug\EntityPos.obj
+         x64_Debug\EntityTile.obj
+         x64_Debug\ExperienceOrb.obj
+         x64_Debug\ExplodePacket.obj
+         x64_Debug\Explosion.obj
+         x64_Debug\Facing.obj
+         x64_Debug\FallingTile.obj
+         x64_Debug\FarmTile.obj
+         x64_Debug\FastNoise.obj
+         x64_Debug\FenceGateTile.obj
+         x64_Debug\FenceTile.obj
+         x64_Debug\File.obj
+         x64_Debug\FileHeader.obj
+         x64_Debug\FileInputStream.obj
+         x64_Debug\FileOutputStream.obj
+         x64_Debug\Fireball.obj
+         x64_Debug\FireTile.obj
+         x64_Debug\FishingHook.obj
+         x64_Debug\FishingRodItem.obj
+         x64_Debug\FixedBiomeSource.obj
+         x64_Debug\FlatLayer.obj
+         x64_Debug\FlatLevelSource.obj
+         x64_Debug\FlintAndSteelItem.obj
+         x64_Debug\FloatBuffer.obj
+         x64_Debug\FlowerFeature.obj
+         x64_Debug\FlyingMob.obj
+         x64_Debug\FoliageColor.obj
+         x64_Debug\FoodConstants.obj
+         x64_Debug\FoodData.obj
+         x64_Debug\FoodItem.obj
+         x64_Debug\FoodRecipies.obj
+         x64_Debug\ForestBiome.obj
+         x64_Debug\FurnaceMenu.obj
+         x64_Debug\FurnaceRecipes.obj
+         x64_Debug\FurnaceResultSlot.obj
+         x64_Debug\FurnaceTile.obj
+         x64_Debug\FurnaceTileEntity.obj
+         x64_Debug\FuzzyZoomLayer.obj
+         x64_Debug\GameEventPacket.obj
+         x64_Debug\GeneralStat.obj
+         x64_Debug\GetInfoPacket.obj
+         x64_Debug\Ghast.obj
+         x64_Debug\Giant.obj
+         x64_Debug\GlassTile.obj
+         x64_Debug\GlobalEntity.obj
+         x64_Debug\GrassColor.obj
+         x64_Debug\GrassTile.obj
+         x64_Debug\GravelTile.obj
+         x64_Debug\HalfTransparentTile.obj
+         x64_Debug\Hasher.obj
+         x64_Debug\HatchetItem.obj
+         x64_Debug\HellBiome.obj
+         x64_Debug\HellDimension.obj
+         x64_Debug\HellFireFeature.obj
+         x64_Debug\HellPortalFeature.obj
+         x64_Debug\HellRandomLevelSource.obj
+         x64_Debug\HellSandTile.obj
+         x64_Debug\HellSpringFeature.obj
+         x64_Debug\HellStoneTile.obj
+         x64_Debug\HitResult.obj
+         x64_Debug\HoeItem.obj
+         x64_Debug\HouseFeature.obj
+         x64_Debug\HugeMushroomFeature.obj
+         x64_Debug\HugeMushroomTile.obj
+         x64_Debug\I18n.obj
+         x64_Debug\IceTile.obj
+         x64_Debug\ImprovedNoise.obj
+         x64_Debug\ContainerMenu.obj
+         x64_Debug\IndirectEntityDamageSource.obj
+         x64_Debug\InputStream.obj
+         x64_Debug\InputStreamReader.obj
+         x64_Debug\InstantenousMobEffect.obj
+         x64_Debug\IntBuffer.obj
+         x64_Debug\IntCache.obj
+         x64_Debug\InteractPacket.obj
+         x64_Debug\Inventory.obj
+         x64_Debug\InventoryMenu.obj
+         x64_Debug\IslandLayer.obj
+         x64_Debug\Item.obj
+         x64_Debug\ItemEntity.obj
+         x64_Debug\ItemInstance.obj
+         x64_Debug\ItemStat.obj
+         x64_Debug\KeepAlivePacket.obj
+         x64_Debug\LadderTile.obj
+         x64_Debug\LakeFeature.obj
+         x64_Debug\Language.obj
+         x64_Debug\LargeCaveFeature.obj
+         x64_Debug\LargeFeature.obj
+         x64_Debug\LargeHellCaveFeature.obj
+         x64_Debug\Layer.obj
+         x64_Debug\LeafTile.obj
+         x64_Debug\LeafTileItem.obj
+         x64_Debug\LevelConflictException.obj
+         x64_Debug\LevelData.obj
+         x64_Debug\Level.obj
+         x64_Debug\LevelChunk.obj
+         x64_Debug\LevelEventPacket.obj
+         x64_Debug\LevelSettings.obj
+         x64_Debug\LevelStorage.obj
+         x64_Debug\LevelStorageProfilerDecorator.obj
+         x64_Debug\LevelSummary.obj
+         x64_Debug\LevelType.obj
+         x64_Debug\LeverTile.obj
+         x64_Debug\LightGemFeature.obj
+         x64_Debug\LightGemTile.obj
+         x64_Debug\LightningBolt.obj
+         x64_Debug\LiquidTile.obj
+         x64_Debug\LiquidTileDynamic.obj
+         x64_Debug\LiquidTileStatic.obj
+         x64_Debug\LockedChestTile.obj
+         x64_Debug\LoginPacket.obj
+         x64_Debug\MapItem.obj
+         x64_Debug\MapItemSavedData.obj
+         x64_Debug\Material.obj
+         x64_Debug\MaterialColor.obj
+         x64_Debug\JavaMath.obj
+         x64_Debug\McRegionChunkStorage.obj
+         x64_Debug\McRegionLevelStorageSource.obj
+         x64_Debug\McRegionLevelStorage.obj
+         x64_Debug\MelonTile.obj
+         x64_Debug\MenuBackup.obj
+         x64_Debug\MetalTile.obj
+         x64_Debug\Minecart.obj
+         x64_Debug\MinecartItem.obj
+         x64_Debug\Minecraft.World.obj
+         x64_Debug\MineShaftFeature.obj
+         x64_Debug\MineShaftPieces.obj
+         x64_Debug\MineShaftStart.obj
+         x64_Debug\Mob.obj
+         x64_Debug\MobCategory.obj
+         x64_Debug\MobEffect.obj
+         x64_Debug\MobEffectInstance.obj
+         x64_Debug\MobSpawner.obj
+         x64_Debug\MobSpawnerTile.obj
+         x64_Debug\MobSpawnerTileEntity.obj
+         x64_Debug\MockedLevelStorage.obj
+         x64_Debug\Monster.obj
+         x64_Debug\MonsterRoomFeature.obj
+         x64_Debug\MoveEntityPacket.obj
+         x64_Debug\MoveEntityPacketSmall.obj
+         x64_Debug\MovePlayerPacket.obj
+         x64_Debug\Mth.obj
+         x64_Debug\Mushroom.obj
+         x64_Debug\MusicTile.obj
+         x64_Debug\MusicTileEntity.obj
+         x64_Debug\NbtIo.obj
+         x64_Debug\Node.obj
+         x64_Debug\NotGateTile.obj
+         x64_Debug\ObsidianTile.obj
+         x64_Debug\OldChunkStorage.obj
+         x64_Debug\OreFeature.obj
+         x64_Debug\OreRecipies.obj
+         x64_Debug\OreTile.obj
+         x64_Debug\Packet.obj
+         x64_Debug\PacketListener.obj
+         x64_Debug\Painting.obj
+         x64_Debug\Path.obj
+         x64_Debug\PathFinder.obj
+         x64_Debug\PathfinderMob.obj
+         x64_Debug\PerlinNoise.obj
+         x64_Debug\PerlinSimplexNoise.obj
+         x64_Debug\PickaxeItem.obj
+         x64_Debug\Pig.obj
+         x64_Debug\PigZombie.obj
+         x64_Debug\PineFeature.obj
+         x64_Debug\PistonBaseTile.obj
+         x64_Debug\PistonExtensionTile.obj
+         x64_Debug\PistonMovingPiece.obj
+         x64_Debug\PistonPieceEntity.obj
+         x64_Debug\PistonTileItem.obj
+         x64_Debug\PlainsBiome.obj
+         x64_Debug\Player.obj
+         x64_Debug\PlayerActionPacket.obj
+         x64_Debug\PlayerCommandPacket.obj
+         x64_Debug\PlayerInfoPacket.obj
+         x64_Debug\PlayerInputPacket.obj
+         x64_Debug\PortalForcer.obj
+         x64_Debug\PortalTile.obj
+         x64_Debug\Pos.obj
+         x64_Debug\PreLoginPacket.obj
+         x64_Debug\PressurePlateTile.obj
+         x64_Debug\PrimedTnt.obj
+         x64_Debug\PumpkinFeature.obj
+         x64_Debug\PumpkinTile.obj
+         x64_Debug\RailTile.obj
+         x64_Debug\RainforestBiome.obj
+         x64_Debug\Random.obj
+         x64_Debug\RandomLevelSource.obj
+         x64_Debug\ReadOnlyChunkCache.obj
+         x64_Debug\Recipes.obj
+         x64_Debug\RecordingItem.obj
+         x64_Debug\RecordPlayerTile.obj
+         x64_Debug\RedStoneDustTile.obj
+         x64_Debug\RedStoneItem.obj
+         x64_Debug\RedStoneOreTile.obj
+         x64_Debug\ReedsFeature.obj
+         x64_Debug\ReedTile.obj
+         x64_Debug\Region.obj
+         x64_Debug\RegionFile.obj
+         x64_Debug\RegionFileCache.obj
+         x64_Debug\RemoveEntitiesPacket.obj
+         x64_Debug\RemoveMobEffectPacket.obj
+         x64_Debug\RespawnPacket.obj
+         x64_Debug\ResultContainer.obj
+         x64_Debug\ResultSlot.obj
+         x64_Debug\RiverInitLayer.obj
+         x64_Debug\RiverLayer.obj
+         x64_Debug\RiverMixerLayer.obj
+         x64_Debug\Rotate.obj
+         x64_Debug\SaddleItem.obj
+         x64_Debug\SandFeature.obj
+         x64_Debug\SandStoneTile.obj
+         x64_Debug\HeavyTile.obj
+         x64_Debug\Sapling.obj
+         x64_Debug\SaplingTileItem.obj
+         x64_Debug\SavedData.obj
+         x64_Debug\SavedDataStorage.obj
+         x64_Debug\Scale.obj
+         x64_Debug\SeedItem.obj
+         x64_Debug\ServerSettingsChangedPacket.obj
+         x64_Debug\SetCarriedItemPacket.obj
+         x64_Debug\SetCreativeModeSlotPacket.obj
+         x64_Debug\SetEntityDataPacket.obj
+         x64_Debug\SetEntityMotionPacket.obj
+         x64_Debug\SetEquippedItemPacket.obj
+         x64_Debug\SetExperiencePacket.obj
+         x64_Debug\SetHealthPacket.obj
+         x64_Debug\SetRidingPacket.obj
+         x64_Debug\SetSpawnPositionPacket.obj
+         x64_Debug\SetTimePacket.obj
+         x64_Debug\ShapedRecipy.obj
+         x64_Debug\ShapelessRecipy.obj
+         x64_Debug\SharedConstants.obj
+         x64_Debug\ShearsItem.obj
+         x64_Debug\Sheep.obj
+         x64_Debug\ShovelItem.obj
+         x64_Debug\SignItem.obj
+         x64_Debug\SignTile.obj
+         x64_Debug\SignTileEntity.obj
+         x64_Debug\SignUpdatePacket.obj
+         x64_Debug\Silverfish.obj
+         x64_Debug\SimpleContainer.obj
+         x64_Debug\SimplexNoise.obj
+         x64_Debug\Skeleton.obj
+         x64_Debug\Slime.obj
+         x64_Debug\Slot.obj
+         x64_Debug\SmoothFloat.obj
+         x64_Debug\SmoothLayer.obj
+         x64_Debug\SmoothStoneBrickTile.obj
+         x64_Debug\SmoothZoomLayer.obj
+         x64_Debug\Snowball.obj
+         x64_Debug\SnowballItem.obj
+         x64_Debug\SnowTile.obj
+         x64_Debug\Socket.obj
+         x64_Debug\Spider.obj
+         x64_Debug\Sponge.obj
+         x64_Debug\SpringFeature.obj
+         x64_Debug\SpringTile.obj
+         x64_Debug\SpruceFeature.obj
+         x64_Debug\Squid.obj
+         x64_Debug\Stat.obj
+         x64_Debug\Stats.obj
+         x64_Debug\StairTile.obj
+         x64_Debug\stdafx.obj
+         x64_Debug\StemTile.obj
+         x64_Debug\StoneMonsterTile.obj
+         x64_Debug\StoneSlabTile.obj
+         x64_Debug\StoneSlabTileItem.obj
+         x64_Debug\StoneTile.obj
+         x64_Debug\StringHelpers.obj
+         x64_Debug\StrongholdFeature.obj
+         x64_Debug\StrongholdPieces.obj
+         x64_Debug\StructureFeature.obj
+         x64_Debug\StructurePiece.obj
+         x64_Debug\StructureRecipies.obj
+         x64_Debug\StructureStart.obj
+         x64_Debug\SwampBiome.obj
+         x64_Debug\SwampTreeFeature.obj
+         x64_Debug\SynchedEntityData.obj
+         x64_Debug\Synth.obj
+         x64_Debug\system.obj
+         x64_Debug\Tag.obj
+         x64_Debug\TaigaBiome.obj
+         x64_Debug\TakeItemEntityPacket.obj
+         x64_Debug\TallGrass.obj
+         x64_Debug\TallGrassFeature.obj
+         x64_Debug\TeleportEntityPacket.obj
+         x64_Debug\TemperatureLayer.obj
+         x64_Debug\TemperatureMixerLayer.obj
+         x64_Debug\TextureChangePacket.obj
+         x64_Debug\TexturePacket.obj
+         x64_Debug\ThinFenceTile.obj
+         x64_Debug\ThreadName.obj
+         x64_Debug\ThrownEgg.obj
+         x64_Debug\TickNextTickData.obj
+         x64_Debug\Tile.obj
+         x64_Debug\TileEventPacket.obj
+         x64_Debug\TileItem.obj
+         x64_Debug\TileEntity.obj
+         x64_Debug\TilePlanterItem.obj
+         x64_Debug\TilePos.obj
+         x64_Debug\TileUpdatePacket.obj
+         x64_Debug\TntTile.obj
+         x64_Debug\ToolRecipies.obj
+         x64_Debug\TopSnowTile.obj
+         x64_Debug\TorchTile.obj
+         x64_Debug\TransparentTile.obj
+         x64_Debug\TrapDoorTile.obj
+         x64_Debug\TrapMenu.obj
+         x64_Debug\TreeFeature.obj
+         x64_Debug\TreeTileItem.obj
+         x64_Debug\UpdateMobEffectPacket.obj
+         x64_Debug\UpdateProgressPacket.obj
+         x64_Debug\UseItemPacket.obj
+         x64_Debug\Vec3.obj
+         x64_Debug\VillageFeature.obj
+         x64_Debug\VillagePieces.obj
+         x64_Debug\Villager.obj
+         x64_Debug\VineTile.obj
+         x64_Debug\VoronoiZoom.obj
+         x64_Debug\WaterColor.obj
+         x64_Debug\WaterLevelChunk.obj
+         x64_Debug\WaterlilyFeature.obj
+         x64_Debug\WaterLilyTile.obj
+         x64_Debug\WaterLilyTileItem.obj
+         x64_Debug\WaterWorkerEnchantment.obj
+         x64_Debug\WeaponItem.obj
+         x64_Debug\WeaponRecipies.obj
+         x64_Debug\WeighedRandom.obj
+         x64_Debug\Wolf.obj
+         x64_Debug\TreeTile.obj
+         x64_Debug\WebTile.obj
+         x64_Debug\WorkbenchTile.obj
+         x64_Debug\ConsoleSaveFileInputStream.obj
+         x64_Debug\ConsoleSaveFileOutputStream.obj
+         x64_Debug\Zombie.obj
+         x64_Debug\WaterAnimal.obj
+         x64_Debug\ZoomLayer.obj
+     1>Container.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
+         Minecraft.World.vcxproj -> E:\Project LCE\Minecraft.World\\x64_Debug\Minecraft.World.lib
+     1>Done Building Project "E:\Project LCE\Minecraft.World\Minecraft.World.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:01:57.20
