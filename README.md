@@ -2,8 +2,8 @@
 # Minecraft: Project LCE
 <div align="center">
 
-![Static Badge](https://img.shields.io/badge/Discord-Join%20Server-blue?style=for-the-badge&logo=discord&logoColor=white&link=https%3A%2F%2Fdiscord.gg%2F5s6WrKe4gt)
-![Static Badge](https://img.shields.io/badge/Fluxer-Join%20Community-purple?style=for-the-badge&logo=fluxer&logoColor=white&link=https%3A%2F%2Ffluxer.gg%2FzDL9gP7L)
+[![Static Badge](https://img.shields.io/badge/Discord-Join%20Server-blue?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5s6WrKe4gt)
+[![Static Badge](https://img.shields.io/badge/Fluxer-Join%20Community-purple?style=for-the-badge&logo=fluxer&logoColor=white)](https://fluxer.gg/zDL9gP7L)
 
 ![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fprojectlce%2Fblockgame&query=stargazers_count&style=for-the-badge&logo=github&logoColor=white&label=Starred&color=yellow)
 ![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fprojectlce%2Fblockgame&query=open_issues&style=for-the-badge&logo=github&logoColor=white&label=Issues&color=red)
